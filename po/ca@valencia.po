@@ -5,60 +5,120 @@
 # Jordi Serratosa <jordis@softcatala.cat>, 2012.
 # Gil Forcada <gilforcada@guifi.net>, 2012, 2013, 2014.
 # Josep Sànchez <papapep@gmx.com>, 2013.
-#
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-online-accounts master\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
-"online-accounts&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2017-10-03 16:41+0000\n"
-"PO-Revision-Date: 2017-07-11 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-online-accounts/"
+"issues\n"
+"POT-Creation-Date: 2026-03-17 08:10+0000\n"
+"PO-Revision-Date: 2026-12-02 18:48+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
-"Language: ca-valencia\n"
+"Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 1.8.7.1\n"
+"X-Generator: Minairó 1.17.0\n"
+
+#: data/org.gnome.goa-daemon.desktop.in:3 src/daemon/goadaemon.c:1658
+msgid "Online Accounts"
+msgstr "Comptes en línia"
+
+#: data/org.gnome.goa-daemon.desktop.in:4
+msgid "Notifications shown by Online Accounts daemon"
+msgstr "Notificacions mostrades pel dimoni de comptes en línia"
 
 #. TODO: more specific
-#: ../src/daemon/goadaemon.c:1172 ../src/daemon/goadaemon.c:1456
+#: src/daemon/goadaemon.c:1168 src/daemon/goadaemon.c:1489
 #, c-format
 msgid "Failed to find a provider for: %s"
-msgstr "No s'ha trobat cap proveïdor per: %s"
+msgstr "No s'ha trobat cap proveïdor per a: %s"
 
-#: ../src/daemon/goadaemon.c:1399
+#: src/daemon/goadaemon.c:1432
 msgid "IsLocked property is set for account"
 msgstr "La propietat «IsLocked» està establida pel compte"
 
 #. TODO: more specific
-#: ../src/daemon/goadaemon.c:1444
+#: src/daemon/goadaemon.c:1477
 msgid "ProviderType property is not set for account"
 msgstr "El compte no té cap valor a la propietat «ProviderType»"
 
+#: src/daemon/goadaemon.c:1640
+#, c-format
+msgid "Failed to sign in to “%s”"
+msgstr "No s'ha pogut iniciar la sessió a «%s»"
+
+#: src/daemon/goadaemon.c:1645
+msgid "Failed to sign in to multiple accounts"
+msgstr "No s'ha pogut iniciar la sessió en diversos comptes"
+
+#: src/daemon/goadaemon.c:1661
+msgid "Account Action Required"
+msgstr "Es requereix una acció al compte"
+
+#: src/goabackend/goaauthflowbutton.c:148
+#: src/goabackend/goaproviderdialog.c:840
+msgid "_Sign In…"
+msgstr "Inicia la _sessió…"
+
+#: src/goabackend/goaauthflowbutton.c:162
+msgid "_Copy Link"
+msgstr "_Copia l'enllaç"
+
+#: src/goabackend/goaauthflowbutton.c:173
+msgid "Copy the authorization URL to continue with a specific web browser."
+msgstr ""
+"Copia l'URL d'autorització per a continuar amb un navegador web específic."
+
+#: src/goabackend/goadavclient.c:778 src/goabackend/goakerberosprovider.c:318
+#: src/goabackend/goaprovider.c:1078
+#, c-format
+msgid "Unknown error"
+msgstr "Error desconegut"
+
 #. TODO: more specific
-#: ../src/goabackend/goaewsclient.c:238
+#: src/goabackend/goadavclient.c:1310 src/goabackend/goaimapauthlogin.c:104
+#: src/goabackend/goakerberosprovider.c:290
+#: src/goabackend/goakerberosprovider.c:312 src/goabackend/goasmtpauth.c:102
+#: src/goabackend/goasmtpauth.c:473 src/goabackend/goautils.c:808
+#, c-format
+msgid "Authentication failed"
+msgstr "Ha fallat l'autenticació"
+
+#: src/goabackend/goadavclient.c:1317
+msgid "Cannot find WebDAV endpoint"
+msgstr "No s'ha pogut trobar el punt final WebDAV"
+
+#: src/goabackend/goadavclient.c:1430 src/goabackend/goaoauth2provider.c:888
+#: src/goabackend/goaowncloudprovider.c:622
+#: src/goabackend/goawebdavprovider.c:648
+#, c-format
+msgid "Invalid URI: %s"
+msgstr "URI invàlid: %s"
+
+#. TODO: more specific
+#: src/goabackend/goaewsclient.c:278
 #, c-format
 msgid "Failed to parse autodiscover response XML"
 msgstr "No s'ha pogut analitzar l'XML de la resposta d'autodescoberta"
 
 #. TODO: more specific
 #. Translators: the parameter is an XML element name.
-#: ../src/goabackend/goaewsclient.c:249 ../src/goabackend/goaewsclient.c:264
-#: ../src/goabackend/goaewsclient.c:279
+#: src/goabackend/goaewsclient.c:289 src/goabackend/goaewsclient.c:304
+#: src/goabackend/goaewsclient.c:319
 #, c-format
 msgid "Failed to find “%s” element"
 msgstr "No s'ha pogut trobar l'element «%s»"
 
 #. TODO: more specific
-#: ../src/goabackend/goaewsclient.c:300
+#: src/goabackend/goaewsclient.c:340
 #, c-format
-msgid "Failed to find ASUrl and OABUrl in autodiscover response"
-msgstr ""
-"No s'ha pogut trobar l'ASUrl ni l'OABUrl en la resposta d'autodescoberta"
+msgid "Failed to find ASUrl in autodiscover response"
+msgstr "No s'ha pogut trobar l'ASUrl en la resposta d'autodescoberta"
 
-#: ../src/goabackend/goaexchangeprovider.c:51
+#: src/goabackend/goaexchangeprovider.c:52
 msgid "Microsoft Exchange"
 msgstr "Microsoft Exchange"
 
@@ -66,142 +126,84 @@ msgstr "Microsoft Exchange"
 #. * (eg., debarshi.ray@gmail.com or rishi), and the
 #. * (%s, %d) is the error domain and code.
 #.
-#: ../src/goabackend/goaexchangeprovider.c:248
-#: ../src/goabackend/goalastfmprovider.c:287
-#: ../src/goabackend/goaowncloudprovider.c:299
+#: src/goabackend/goaexchangeprovider.c:258
+#: src/goabackend/goawebdavprovider.c:304
 #, c-format
 msgid "Invalid password with username “%s” (%s, %d): "
 msgstr "La contrasenya per a l'usuari «%s» no és correcta (%s, %d): "
 
-#: ../src/goabackend/goaexchangeprovider.c:396
-#: ../src/goabackend/goaimapsmtpprovider.c:686
-msgid "_E-mail"
-msgstr "_Adreça electrònica"
+#. provider name
+#: src/goabackend/goaexchangeprovider.c:389
+msgid ""
+"Connect to a Microsoft Exchange provider to access calendars, contacts and "
+"files"
+msgstr ""
+"Connecta amb un proveïdor de Microsoft Exchange per accedir als calendaris, "
+"contactes i fitxers"
 
-#: ../src/goabackend/goaexchangeprovider.c:397
-#: ../src/goabackend/goaimapsmtpprovider.c:706
-#: ../src/goabackend/goaimapsmtpprovider.c:726
-#: ../src/goabackend/goalastfmprovider.c:429
-#: ../src/goabackend/goaowncloudprovider.c:538
+#: src/goabackend/goaexchangeprovider.c:392
+#: src/goabackend/goaimapsmtpprovider.c:706
+msgid "_Email"
+msgstr "Correu _electrònic"
+
+#: src/goabackend/goaexchangeprovider.c:393
+#: src/goabackend/goafedoraprovider.c:171
+#: src/goabackend/goaimapsmtpprovider.c:707
+#: src/goabackend/goaimapsmtpprovider.c:750
+#: src/goabackend/goaimapsmtpprovider.c:794
+#: src/goabackend/goawebdavprovider.c:408
 msgid "_Password"
 msgstr "_Contrasenya"
 
-#: ../src/goabackend/goaexchangeprovider.c:400
-msgid "_Custom"
-msgstr "_Personalitzat"
+#: src/goabackend/goaexchangeprovider.c:394
+msgid ""
+"Exchange account details will be auto-detected from your email address when "
+"possible"
+msgstr ""
+"Els detalls del compte Exchange seran detectats automàticament a partir de "
+"l'adreça de correu electrònic quan siga possible"
 
-#: ../src/goabackend/goaexchangeprovider.c:411
-#: ../src/goabackend/goaimapsmtpprovider.c:705
-#: ../src/goabackend/goaimapsmtpprovider.c:725
-#: ../src/goabackend/goakerberosprovider.c:739
-#: ../src/goabackend/goalastfmprovider.c:428
-#: ../src/goabackend/goaowncloudprovider.c:537
+#: src/goabackend/goaexchangeprovider.c:405
+msgid "Account Details"
+msgstr "Detalls del compte"
+
+#: src/goabackend/goaexchangeprovider.c:406
+#: src/goabackend/goafedoraprovider.c:170
+#: src/goabackend/goaimapsmtpprovider.c:749
+#: src/goabackend/goaimapsmtpprovider.c:793
+#: src/goabackend/goawebdavprovider.c:407
 msgid "User_name"
 msgstr "Nom d'_usuari"
 
-#: ../src/goabackend/goaexchangeprovider.c:412
-#: ../src/goabackend/goaowncloudprovider.c:536
-msgid "_Server"
-msgstr "_Servidor"
+#: src/goabackend/goaexchangeprovider.c:407
+msgid "_Domain"
+msgstr "_Domini"
 
-#. --
-#: ../src/goabackend/goaexchangeprovider.c:422
-#: ../src/goabackend/goaimapsmtpprovider.c:738
-#: ../src/goabackend/goakerberosprovider.c:744
-#: ../src/goabackend/goalastfmprovider.c:437
-#: ../src/goabackend/goaowncloudprovider.c:552
-#: ../src/goabackend/goatelepathyprovider.c:651
-msgid "_Cancel"
-msgstr "_Cancel·la"
+#: src/goabackend/goaexchangeprovider.c:408
+msgid "Example domain: example.com"
+msgstr "Domini d'exemple: exemple.cat"
 
-#: ../src/goabackend/goaexchangeprovider.c:423
-#: ../src/goabackend/goakerberosprovider.c:745
-#: ../src/goabackend/goalastfmprovider.c:438
-#: ../src/goabackend/goaowncloudprovider.c:553
-msgid "C_onnect"
-msgstr "C_onnecta"
+#: src/goabackend/goafedoraprovider.c:51
+msgid "Fedora"
+msgstr "Fedora"
 
-#: ../src/goabackend/goaexchangeprovider.c:439
-#: ../src/goabackend/goaimapsmtpprovider.c:754
-#: ../src/goabackend/goakerberosprovider.c:761
-#: ../src/goabackend/goalastfmprovider.c:454
-#: ../src/goabackend/goaowncloudprovider.c:568
-msgid "Connecting…"
-msgstr "S'està connectant…"
-
-#: ../src/goabackend/goaexchangeprovider.c:539
-#: ../src/goabackend/goaexchangeprovider.c:733
-#: ../src/goabackend/goaimapsmtpprovider.c:916
-#: ../src/goabackend/goaimapsmtpprovider.c:951
-#: ../src/goabackend/goaimapsmtpprovider.c:1043
-#: ../src/goabackend/goaimapsmtpprovider.c:1312
-#: ../src/goabackend/goaimapsmtpprovider.c:1388
-#: ../src/goabackend/goakerberosprovider.c:1155
-#: ../src/goabackend/goalastfmprovider.c:652
-#: ../src/goabackend/goalastfmprovider.c:820
-#: ../src/goabackend/goamediaserverprovider.c:420
-#: ../src/goabackend/goaoauth2provider.c:1062
-#: ../src/goabackend/goaoauthprovider.c:859
-#: ../src/goabackend/goaowncloudprovider.c:671
-#: ../src/goabackend/goaowncloudprovider.c:888
-#: ../src/goabackend/goatelepathyprovider.c:475
-#: ../src/goabackend/goatelepathyprovider.c:514
-#: ../src/goabackend/goatelepathyprovider.c:682
-#, c-format
-msgid "Dialog was dismissed"
-msgstr "S'ha descartat el diàleg"
-
-#: ../src/goabackend/goaexchangeprovider.c:577
-#: ../src/goabackend/goaexchangeprovider.c:761
-#: ../src/goabackend/goaimapsmtpprovider.c:984
-#: ../src/goabackend/goaimapsmtpprovider.c:1081
-#: ../src/goabackend/goaimapsmtpprovider.c:1339
-#: ../src/goabackend/goaimapsmtpprovider.c:1416
-#: ../src/goabackend/goalastfmprovider.c:686
-#: ../src/goabackend/goalastfmprovider.c:839
-#: ../src/goabackend/goaowncloudprovider.c:713
-#: ../src/goabackend/goaowncloudprovider.c:912
-#, c-format
-msgid "Dialog was dismissed (%s, %d): "
-msgstr "S'ha descartat el diàleg (%s, %d): "
-
-#: ../src/goabackend/goaexchangeprovider.c:590
-#: ../src/goabackend/goaimapsmtpprovider.c:997
-#: ../src/goabackend/goaimapsmtpprovider.c:1094
-#: ../src/goabackend/goaowncloudprovider.c:726
-msgid "_Ignore"
-msgstr "_Ignora"
-
-#: ../src/goabackend/goaexchangeprovider.c:595
-#: ../src/goabackend/goaexchangeprovider.c:780
-#: ../src/goabackend/goaimapsmtpprovider.c:1002
-#: ../src/goabackend/goaimapsmtpprovider.c:1099
-#: ../src/goabackend/goaimapsmtpprovider.c:1358
-#: ../src/goabackend/goaimapsmtpprovider.c:1435
-#: ../src/goabackend/goakerberosprovider.c:1262
-#: ../src/goabackend/goalastfmprovider.c:698
-#: ../src/goabackend/goalastfmprovider.c:856
-#: ../src/goabackend/goaowncloudprovider.c:731
-#: ../src/goabackend/goaowncloudprovider.c:931
-msgid "_Try Again"
-msgstr "_Torna-ho a intentar"
-
-#: ../src/goabackend/goaexchangeprovider.c:600
-#: ../src/goabackend/goaexchangeprovider.c:773
-msgid "Error connecting to Microsoft Exchange server"
+#: src/goabackend/goafedoraprovider.c:167
+#: src/goabackend/goakerberosprovider.c:557
+msgid "Access restricted web and network resources for your organization"
 msgstr ""
-"S'ha produït un error en connectar-se al servidor de Microsoft Exchange"
+"Accedeix a recursos web i de xarxa restringits per a la teua organització"
 
-#: ../src/goabackend/goafacebookprovider.c:56
-msgid "Facebook"
-msgstr "Facebook"
+#: src/goabackend/goafedoraprovider.c:337
+#, c-format
+msgid "Failed to get principal from user name “%s”"
+msgstr "No s'ha pogut obtindre el principal del nom d'usuari «%s»"
 
-#: ../src/goabackend/goafacebookprovider.c:183
-#: ../src/goabackend/goaflickrprovider.c:155
-#: ../src/goabackend/goafoursquareprovider.c:154
-#: ../src/goabackend/goagoogleprovider.c:191
-#: ../src/goabackend/goatodoistprovider.c:193
-#: ../src/goabackend/goawindowsliveprovider.c:159
+#: src/goabackend/goagoogleprovider.c:57
+msgid "Google"
+msgstr "Google"
+
+#: src/goabackend/goagoogleprovider.c:212
+#: src/goabackend/goamsgraphprovider.c:185
 #, c-format
 msgid ""
 "Expected status 200 when requesting your identity, instead got status %d (%s)"
@@ -210,88 +212,37 @@ msgstr ""
 "l'estat %d (%s)"
 
 #. TODO: more specific
-#: ../src/goabackend/goafacebookprovider.c:202
-#: ../src/goabackend/goafacebookprovider.c:213
-#: ../src/goabackend/goafacebookprovider.c:219
-#: ../src/goabackend/goaflickrprovider.c:174
-#: ../src/goabackend/goaflickrprovider.c:185
-#: ../src/goabackend/goaflickrprovider.c:196
-#: ../src/goabackend/goaflickrprovider.c:205
-#: ../src/goabackend/goaflickrprovider.c:218
-#: ../src/goabackend/goafoursquareprovider.c:173
-#: ../src/goabackend/goafoursquareprovider.c:184
-#: ../src/goabackend/goafoursquareprovider.c:195
-#: ../src/goabackend/goafoursquareprovider.c:206
-#: ../src/goabackend/goafoursquareprovider.c:215
-#: ../src/goabackend/goafoursquareprovider.c:228
-#: ../src/goabackend/goagoogleprovider.c:210
-#: ../src/goabackend/goagoogleprovider.c:221
-#: ../src/goabackend/goalastfmprovider.c:212
-#: ../src/goabackend/goalastfmprovider.c:221
-#: ../src/goabackend/goalastfmprovider.c:230
-#: ../src/goabackend/goalastfmprovider.c:238
-#: ../src/goabackend/goalastfmprovider.c:244
-#: ../src/goabackend/goalastfmprovider.c:512
-#: ../src/goabackend/goalastfmprovider.c:521
-#: ../src/goabackend/goalastfmprovider.c:538
-#: ../src/goabackend/goalastfmprovider.c:544
-#: ../src/goabackend/goaoauth2provider.c:716
-#: ../src/goabackend/goaoauth2provider.c:746
-#: ../src/goabackend/goaoauth2provider.c:757
-#: ../src/goabackend/goatodoistprovider.c:212
-#: ../src/goabackend/goatodoistprovider.c:223
-#: ../src/goabackend/goatodoistprovider.c:234 ../src/goabackend/goautils.c:313
-#: ../src/goabackend/goawindowsliveprovider.c:178
-#: ../src/goabackend/goawindowsliveprovider.c:189
-#: ../src/goabackend/goawindowsliveprovider.c:198
-#: ../src/goabackend/goawindowsliveprovider.c:211
+#: src/goabackend/goagoogleprovider.c:231
+#: src/goabackend/goagoogleprovider.c:242
+#: src/goabackend/goamsgraphprovider.c:204
+#: src/goabackend/goamsgraphprovider.c:215
+#: src/goabackend/goamsgraphprovider.c:246
+#: src/goabackend/goaoauth2provider.c:701
+#: src/goabackend/goaoauth2provider.c:780
+#: src/goabackend/goaoauth2provider.c:810
+#: src/goabackend/goaoauth2provider.c:821
+#: src/goabackend/goaoauth2provider.c:963
+#: src/goabackend/goaowncloudprovider.c:338
+#: src/goabackend/goaowncloudprovider.c:538
+#: src/goabackend/goaowncloudprovider.c:548
+#: src/goabackend/goaowncloudprovider.c:568 src/goabackend/goautils.c:136
 #, c-format
 msgid "Could not parse response"
 msgstr "No s'ha pogut analitzar la resposta"
 
-#: ../src/goabackend/goaflickrprovider.c:56
-msgid "Flickr"
-msgstr "Flickr"
-
-#: ../src/goabackend/goaflickrprovider.c:293
-msgid "Your system time is invalid. Check your date and time settings."
-msgstr ""
-"L'hora del sistema no és correcte. Comproveu la configuració de la data i "
-"l'hora."
-
-#: ../src/goabackend/goafoursquareprovider.c:57
-msgid "Foursquare"
-msgstr "Foursquare"
-
-#: ../src/goabackend/goagoogleprovider.c:56
-msgid "Google"
-msgstr "Google"
-
 #. TODO: more specific
-#: ../src/goabackend/goaimapauthlogin.c:89 ../src/goabackend/goasmtpauth.c:155
+#: src/goabackend/goaimapauthlogin.c:84 src/goabackend/goaoauth2provider.c:1346
+#: src/goabackend/goasmtpauth.c:149
 #, c-format
 msgid "Service not available"
 msgstr "El servei no està disponible"
 
-#. TODO: more specific
-#: ../src/goabackend/goaimapauthlogin.c:109
-#: ../src/goabackend/goalastfmprovider.c:529
-#: ../src/goabackend/goasmtpauth.c:108 ../src/goabackend/goautils.c:883
-#, c-format
-msgid "Authentication failed"
-msgstr "Ha fallat l'autenticació"
-
-#: ../src/goabackend/goaimapauthlogin.c:134
-#, c-format
-msgid "Server does not support PLAIN"
-msgstr "El servidor no permet utilitzar «PLAIN»"
-
-#: ../src/goabackend/goaimapauthlogin.c:186 ../src/goabackend/goasmtpauth.c:606
+#: src/goabackend/goaimapauthlogin.c:157 src/goabackend/goasmtpauth.c:616
 #, c-format
 msgid "Server does not support STARTTLS"
 msgstr "El servidor no permet utilitzar «STARTTLS»"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:61
+#: src/goabackend/goaimapsmtpprovider.c:55
 msgid "IMAP and SMTP"
 msgstr "IMAP i SMTP"
 
@@ -305,170 +256,193 @@ msgstr "IMAP i SMTP"
 #. * username (eg., rishi), and the (%s, %d)
 #. * is the error domain and code.
 #.
-#: ../src/goabackend/goaimapsmtpprovider.c:364
-#: ../src/goabackend/goaimapsmtpprovider.c:415
+#: src/goabackend/goaimapsmtpprovider.c:320
+#: src/goabackend/goaimapsmtpprovider.c:369
 #, c-format
 msgid "Invalid %s with username “%s” (%s, %d): "
 msgstr "%s no vàlid amb l'usuari «%s» (%s, %d): "
 
-#. Translators: the following four strings are used to show a
-#. * combo box similar to the one in the evolution module.
-#. * Encryption: None
-#. *             STARTTLS after connecting
-#. *             SSL on a dedicated port
-#.
-#: ../src/goabackend/goaimapsmtpprovider.c:603
-msgid "_Encryption"
-msgstr "_Encriptació"
+#: src/goabackend/goaimapsmtpprovider.c:571
+#: src/goabackend/goaimapsmtpprovider.c:594
+#: src/goabackend/goaimapsmtpprovider.c:729
+#: src/goabackend/goaimapsmtpprovider.c:770
+#: src/goabackend/goaimapsmtpprovider.c:814
+msgid "Auto-detected"
+msgstr "Detectat automàticament"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:606
-msgid "None"
-msgstr "Cap"
+#: src/goabackend/goaimapsmtpprovider.c:623
+msgid "Unable to auto-detect IMAP and SMTP settings"
+msgstr "No s'han pogut detectar automàticament els paràmetres IMAP o SMTP"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:609
+#: src/goabackend/goaimapsmtpprovider.c:694
 msgid "STARTTLS after connecting"
 msgstr "Utilitza l'STARTTLS després de connectar"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:612
+#. GOA_TLS_TYPE_STARTTLS
+#: src/goabackend/goaimapsmtpprovider.c:695
 msgid "SSL on a dedicated port"
 msgstr "Utilitza l'SSL en un port dedicat"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:687
+#: src/goabackend/goaimapsmtpprovider.c:700
+#: src/goabackend/goaimapsmtpprovider.c:1454
+msgid "Email"
+msgstr "Correu electrònic"
+
+#: src/goabackend/goaimapsmtpprovider.c:701
+msgid "Connect to an email account"
+msgstr "Connecta a un compte de correu"
+
+#: src/goabackend/goaimapsmtpprovider.c:705
 msgid "_Name"
 msgstr "_Nom"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:704
+#: src/goabackend/goaimapsmtpprovider.c:708
+msgid ""
+"IMAP and SMTP details will be auto-detected from your service provider when "
+"possible"
+msgstr ""
+"Si és possible, els detalls d'IMAP i SMTP seran auto-detectats a partir del "
+"proveïdor del servei"
+
+#. IMAP
+#: src/goabackend/goaimapsmtpprovider.c:747
+msgid "IMAP Settings"
+msgstr "Paràmetres IMAP"
+
+#: src/goabackend/goaimapsmtpprovider.c:748
 msgid "IMAP _Server"
 msgstr "_Servidor d'IMAP"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:724
+#: src/goabackend/goaimapsmtpprovider.c:759
+#: src/goabackend/goaimapsmtpprovider.c:803
+msgid "Encryption"
+msgstr "Xifratge"
+
+#: src/goabackend/goaimapsmtpprovider.c:784
+msgid "Example server: imap.example.com"
+msgstr "Servidor d'exemple: imap.exemple.cat"
+
+#. SMTP
+#: src/goabackend/goaimapsmtpprovider.c:791
+msgid "SMTP Settings"
+msgstr "Paràmetres SMTP"
+
+#: src/goabackend/goaimapsmtpprovider.c:792
 msgid "SMTP _Server"
 msgstr "Servidor d'_SMTP"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:739
-#: ../src/goabackend/goaimapsmtpprovider.c:1023
-#: ../src/goabackend/goaimapsmtpprovider.c:1368
-msgid "_Forward"
-msgstr "_Endavant"
+#: src/goabackend/goaimapsmtpprovider.c:828
+msgid "Example server: smtp.example.com"
+msgstr "Servidor d'exemple: smtp.exemple.cat"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:1007
-#: ../src/goabackend/goaimapsmtpprovider.c:1351
-msgid "Error connecting to IMAP server"
-msgstr "S'ha produït un error en connectar-se al servidor d'IMAP"
-
-#: ../src/goabackend/goaimapsmtpprovider.c:1104
-#: ../src/goabackend/goaimapsmtpprovider.c:1428
-msgid "Error connecting to SMTP server"
-msgstr "S'ha produït un error en connectar-se al servidor d'SMTP"
-
-#: ../src/goabackend/goaimapsmtpprovider.c:1541
-msgid "E-mail"
-msgstr "Correu electrònic"
-
-#: ../src/goabackend/goaimapsmtpprovider.c:1545
+#: src/goabackend/goaimapsmtpprovider.c:1445
 msgid "Name"
 msgstr "Nom"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:1555
-#: ../src/goabackend/goaimapsmtpprovider.c:1559
+#: src/goabackend/goaimapsmtpprovider.c:1471
 msgid "IMAP"
 msgstr "IMAP"
 
-#: ../src/goabackend/goaimapsmtpprovider.c:1570
-#: ../src/goabackend/goaimapsmtpprovider.c:1574
+#: src/goabackend/goaimapsmtpprovider.c:1491
 msgid "SMTP"
 msgstr "SMTP"
 
-#: ../src/goabackend/goakerberosprovider.c:102
-msgid "Enterprise Login (Kerberos)"
-msgstr "Entrada corporativa (Kerberos)"
+#: src/goabackend/goakerberosprovider.c:81
+msgid "Kerberos"
+msgstr "Kerberos"
 
-#: ../src/goabackend/goakerberosprovider.c:300
+#: src/goabackend/goakerberosprovider.c:560
+msgid "_Principal"
+msgstr "_Principal"
+
+#: src/goabackend/goakerberosprovider.c:561
+msgid "Example principal: user@EXAMPLE.COM"
+msgstr "Exemple principal: user@exemple.com"
+
+#: src/goabackend/goakerberosprovider.c:1249
 #, c-format
 msgid "Ticketing is disabled for account"
 msgstr "La creació de tiquets està bloquejada pel compte"
 
-#: ../src/goabackend/goakerberosprovider.c:325
+#: src/goabackend/goakerberosprovider.c:1272
 #, c-format
 msgid "Could not find saved credentials for principal “%s” in keyring"
 msgstr ""
 "No s'han pogut trobar les credencials guardades pel principal «%s» a l'anell "
 "de claus"
 
-#: ../src/goabackend/goakerberosprovider.c:338
+#: src/goabackend/goakerberosprovider.c:1288
 #, c-format
 msgid "Did not find password for principal “%s” in credentials"
 msgstr ""
 "No s'ha pogut trobar la contrasenya pel principal «%s» a les credencials"
 
-#: ../src/goabackend/goakerberosprovider.c:731
-msgid "_Domain"
-msgstr "_Domini"
-
-#: ../src/goabackend/goakerberosprovider.c:732
-msgid "Enterprise domain or realm name"
-msgstr "Domini corporatiu o nom del regne"
-
-#: ../src/goabackend/goakerberosprovider.c:974
-#: ../src/goaidentity/goaidentityservice.c:1084
+#: src/goabackend/goakerberosprovider.c:1478
+#: src/goaidentity/goaidentityservice.c:1115
 msgid "Log In to Realm"
 msgstr "Entra al regne"
 
-#: ../src/goabackend/goakerberosprovider.c:975
+#: src/goabackend/goakerberosprovider.c:1479
 msgid "Please enter your password below."
 msgstr "Introduïu la contrasenya a sota."
 
-#: ../src/goabackend/goakerberosprovider.c:976
+#: src/goabackend/goakerberosprovider.c:1480
 msgid "Remember this password"
 msgstr "Recorda la contrasenya"
 
-#: ../src/goabackend/goakerberosprovider.c:1110
-#, c-format
-msgid "The domain is not valid"
-msgstr "El domini no és vàlid"
+#: src/goabackend/goakerberosprovider.c:1490
+msgid "Operation was cancelled"
+msgstr "S'ha cancel·lat l'operació"
 
-#: ../src/goabackend/goakerberosprovider.c:1257
-msgid "Error connecting to enterprise identity server"
-msgstr ""
-"S'ha produït un error en connectar-se al servidor d'identitat corporativa"
-
-#: ../src/goabackend/goakerberosprovider.c:1604
+#: src/goabackend/goakerberosprovider.c:1672
 #, c-format
 msgid "Identity service returned invalid key"
 msgstr "El servei d'identitat ha retornat una clau no vàlida"
 
-#: ../src/goabackend/goalastfmprovider.c:65
-msgid "Last.fm"
-msgstr "Last.fm"
+#: src/goabackend/goamailclient.c:853
+#, c-format
+msgid "Invalid email address “%s”"
+msgstr "L'adreça de correu electrònic no és vàlida «%s»"
 
-#: ../src/goabackend/goalastfmprovider.c:700
-#: ../src/goabackend/goalastfmprovider.c:850
-msgid "Error connecting to Last.fm"
-msgstr "S'ha produït un error en connectar-se a Last.fm"
+#: src/goabackend/goamsgraphprovider.c:65
+msgid "Microsoft 365"
+msgstr "Microsoft 365"
 
-#: ../src/goabackend/goamediaserverprovider.c:63
-msgid "Media Server"
-msgstr "Servidor multimèdia"
-
-#: ../src/goabackend/goamediaserverprovider.c:316
-msgid ""
-"Personal content can be added to your applications through a media server "
-"account."
+#. provider name
+#: src/goabackend/goamsgraphprovider.c:488
+msgid "Connect to Microsoft 365 to access email, calendars, contacts and files"
 msgstr ""
-"Podeu afegir contingut personalitzat a les aplicacions mitjançant un compte "
-"a un servidor multimèdia."
+"Connecta a Microsoft 365 per accedir al correu, calendaris, contactes i "
+"fitxers"
 
-#: ../src/goabackend/goamediaserverprovider.c:329
-msgid "Available Media Servers"
-msgstr "Servidors multimèdia disponibles"
+#: src/goabackend/goamsgraphprovider.c:492
+msgid "Use Organization Account"
+msgstr "Usa el compte de l'organització"
 
-#: ../src/goabackend/goamediaserverprovider.c:360
-msgid "No media servers found"
-msgstr "No s'ha trobat cap servidor multimèdia"
+#: src/goabackend/goamsgraphprovider.c:493
+msgid "Connect using details from an organization or developer account"
+msgstr ""
+"Connecta usant els detalls d'un compte de desenvolupador o d'una organització"
 
-#. Translators: the %d is a HTTP status code and the %s is a textual description of it
-#: ../src/goabackend/goaoauth2provider.c:692
-#: ../src/goabackend/goaoauthprovider.c:542
+#. Translators: See https://learn.microsoft.com/globalization/reference/microsoft-terminology
+#: src/goabackend/goamsgraphprovider.c:500
+msgid "Enter the details provided by your organization"
+msgstr "Introduïu els detalls proporcionats per la vostra organització"
+
+#: src/goabackend/goamsgraphprovider.c:502
+msgid "_Client ID (Optional)"
+msgstr "Identificador de _client (opcional)"
+
+#. Translators: See https://learn.microsoft.com/globalization/reference/microsoft-terminology
+#: src/goabackend/goamsgraphprovider.c:504
+msgid "_Tenant ID"
+msgstr "_Identificador d'inquilí"
+
+#: src/goabackend/goamsgraphprovider.c:505
+msgid "Example ID: 00000000-0000-0000-0000-000000000000"
+msgstr "Identificador d'exemple: 00000000-0000-0000-0000-000000000000"
+
+#: src/goabackend/goaoauth2provider.c:754
 #, c-format
 msgid ""
 "Expected status 200 when requesting access token, instead got status %d (%s)"
@@ -476,307 +450,252 @@ msgstr ""
 "S'esperava l'estat 200 en sol·licitar el testimoni d'autenticació, però s'ha "
 "rebut l'estat %d (%s)"
 
-#: ../src/goabackend/goaoauth2provider.c:874
+#: src/goabackend/goaoauth2provider.c:907
 msgid "Authorization response: "
-msgstr "Resposta d'autorització:"
+msgstr "Resposta d'autorització: "
 
-#: ../src/goabackend/goaoauth2provider.c:944
-#, c-format
-msgid "Authorization response: %s"
-msgstr "Resposta d'autorització: %s"
-
-#: ../src/goabackend/goaoauth2provider.c:1088
-#: ../src/goabackend/goaoauthprovider.c:890
+#: src/goabackend/goaoauth2provider.c:1047
 msgid "Error getting an Access Token: "
 msgstr "S'ha produït un error en obtindre el testimoni d'autenticació: "
 
-#: ../src/goabackend/goaoauth2provider.c:1103
-#: ../src/goabackend/goaoauthprovider.c:903
+#: src/goabackend/goaoauth2provider.c:1063
 msgid "Error getting identity: "
 msgstr "S'ha produït un error en obtindre la identitat: "
 
-#: ../src/goabackend/goaoauth2provider.c:1321
-#: ../src/goabackend/goaoauthprovider.c:1192
+#: src/goabackend/goaoauth2provider.c:1101
+#, c-format
+msgid "Sign in to %s with your browser"
+msgstr "Inicieu la sessió a %s amb el navegador"
+
+#: src/goabackend/goaoauth2provider.c:1614
+#: src/goabackend/goaoauth2provider.c:1786
+#: src/goabackend/goaowncloudprovider.c:824
+msgid "Copied to clipboard"
+msgstr "Copiat al porta-retalls"
+
+#: src/goabackend/goaoauth2provider.c:1737
+#: src/goabackend/goaowncloudprovider.c:1139
 #, c-format
 msgid "Was asked to log in as %s, but logged in as %s"
 msgstr "S'ha demanat identificar-se com a %s, però s'ha connectat com a %s"
 
-#: ../src/goabackend/goaoauth2provider.c:1473
+#: src/goabackend/goaoauth2provider.c:1980
 #, c-format
 msgid "Credentials do not contain access_token"
 msgstr "Les credencials no contenen el testimoni d'autenticació"
 
-#: ../src/goabackend/goaoauth2provider.c:1512
-#: ../src/goabackend/goaoauthprovider.c:1407
+#: src/goabackend/goaoauth2provider.c:2024
 #, c-format
 msgid "Failed to refresh access token (%s, %d): "
 msgstr "No s'ha pogut actualitzar el testimoni d'autenticació (%s, %d): "
 
-#: ../src/goabackend/goaoauthprovider.c:565
-#, c-format
-msgid "Missing access_token or access_token_secret headers in response"
-msgstr ""
-"Manquen les capçaleres del testimoni d'autenticació o del secret del "
-"testimoni d'autenticació en la resposta"
-
-#: ../src/goabackend/goaoauthprovider.c:773
-msgid "Error getting a Request Token: "
-msgstr "S'ha produït un error en obtindre el testimoni de sol·licitud: "
-
-#. Translators: the %d is a HTTP status code and the %s is a textual description of it
-#: ../src/goabackend/goaoauthprovider.c:804
-#, c-format
-msgid ""
-"Expected status 200 for getting a Request Token, instead got status %d (%s)"
-msgstr ""
-"S'esperava l'estat 200 per obtindre el testimoni de sol·licitud demanat, però "
-"s'ha rebut l'estat %d (%s)"
-
-#: ../src/goabackend/goaoauthprovider.c:821
-#, c-format
-msgid "Missing request_token or request_token_secret headers in response"
-msgstr ""
-"Manquen les capçaleres del testimoni de sol·licitud o del secret del "
-"testimoni de sol·licitud en la resposta"
-
-#: ../src/goabackend/goaoauthprovider.c:1363
-#, c-format
-msgid "Credentials do not contain access_token or access_token_secret"
-msgstr ""
-"Les credencials no contenen cap testimoni d'autenticació o secret del "
-"testimoni d'autenticació"
-
-#: ../src/goabackend/goaowncloudprovider.c:68
+#: src/goabackend/goaowncloudprovider.c:65
+#: src/goabackend/goaowncloudprovider.c:849
 msgid "Nextcloud"
 msgstr "Nextcloud"
 
-#: ../src/goabackend/goaowncloudprovider.c:736
-#: ../src/goabackend/goaowncloudprovider.c:924
-msgid "Error connecting to ownCloud server"
-msgstr "S'ha produït un error en connectar-se al servidor d'ownCloud"
+#: src/goabackend/goaowncloudprovider.c:526 src/goabackend/goautils.c:796
+msgid "Not supported"
+msgstr "No és compatible"
 
-# N.T.: Pocket és el nom d'un servei. No es tradueix
-#: ../src/goabackend/goapocketprovider.c:74
-msgid "Pocket"
-msgstr "Pocket"
+#: src/goabackend/goaowncloudprovider.c:850
+msgid "Add a Nextcloud account by providing your server address"
+msgstr ""
+"Afegiu un compte del Nextcloud proporcionant l'adreça del vostre servidor"
 
-#. TODO: more specific
-#: ../src/goabackend/goapocketprovider.c:249
-#, c-format
-msgid "No username or access_token"
-msgstr "Cap nom d'usuari o access_token"
+#: src/goabackend/goaowncloudprovider.c:853
+#: src/goabackend/goawebdavprovider.c:403
+msgid "_Server Address"
+msgstr "Adreça del _servidor"
 
-#: ../src/goabackend/goaprovider.c:119
+#: src/goabackend/goaowncloudprovider.c:854
+#: src/goabackend/goawebdavprovider.c:404
+msgid "Examples: example.com, 192.168.0.82"
+msgstr "Exemples: exemple.cat, 192.168.0.82"
+
+#: src/goabackend/goaprovider.c:117
 msgid "_Mail"
 msgstr "_Correu"
 
-#: ../src/goabackend/goaprovider.c:124
+#: src/goabackend/goaprovider.c:122
 msgid "Cale_ndar"
 msgstr "Calen_dari"
 
-#: ../src/goabackend/goaprovider.c:129
+#: src/goabackend/goaprovider.c:127
 msgid "_Contacts"
 msgstr "Co_ntactes"
 
-#: ../src/goabackend/goaprovider.c:134
-#: ../src/goabackend/goatelepathyprovider.c:951
+#: src/goabackend/goaprovider.c:132
 msgid "C_hat"
 msgstr "_Xat"
 
-#: ../src/goabackend/goaprovider.c:139
+#: src/goabackend/goaprovider.c:137
 msgid "_Documents"
 msgstr "_Documents"
 
-#: ../src/goabackend/goaprovider.c:144
+#: src/goabackend/goaprovider.c:142
 msgid "M_usic"
 msgstr "M_úsica"
 
-#: ../src/goabackend/goaprovider.c:149
+#: src/goabackend/goaprovider.c:147
 msgid "_Photos"
 msgstr "_Fotos"
 
-#: ../src/goabackend/goaprovider.c:154
+#: src/goabackend/goaprovider.c:152
 msgid "_Files"
 msgstr "_Fitxers"
 
-#: ../src/goabackend/goaprovider.c:159
+#: src/goabackend/goaprovider.c:157
 msgid "Network _Resources"
 msgstr "_Recursos de xarxa"
 
-#: ../src/goabackend/goaprovider.c:164
+#: src/goabackend/goaprovider.c:162
 msgid "_Read Later"
 msgstr "_Llig més tard"
 
-#: ../src/goabackend/goaprovider.c:169
+#: src/goabackend/goaprovider.c:167
 msgid "Prin_ters"
 msgstr "Im_pressores"
 
-#: ../src/goabackend/goaprovider.c:174
+#: src/goabackend/goaprovider.c:172
 msgid "_Maps"
 msgstr "_Mapes"
 
-#: ../src/goabackend/goaprovider.c:179
+#: src/goabackend/goaprovider.c:177
 msgid "T_o Do"
 msgstr "T_o Do"
 
-#. Translators: This is a label for a series of
-#. * options switches. For example: “Use for Mail”.
-#: ../src/goabackend/goaprovider.c:613
-#: ../src/goabackend/goatelepathyprovider.c:949
-msgid "Use for"
-msgstr "Utilitza per"
-
-#: ../src/goabackend/goaprovider.c:868
+#: src/goabackend/goaprovider.c:1065
 msgid "Account is disabled"
 msgstr "El compte està inhabilitat"
 
-#: ../src/goabackend/goaprovider.c:881
-msgid "Unknown error"
-msgstr "Error desconegut"
-
-#: ../src/goabackend/goaprovider.c:900
+#: src/goabackend/goaprovider.c:1097
 #, c-format
 msgid "ensure_credentials_sync is not implemented on type %s"
 msgstr "«ensure_credentials_sync» no està implementat al tipus %s"
-
-#. TODO: more specific
-#: ../src/goabackend/goasmtpauth.c:170
-#, c-format
-msgid "TLS not available"
-msgstr "El TLS no està disponible"
-
-#: ../src/goabackend/goasmtpauth.c:476
-#, c-format
-msgid "Unknown authentication mechanism"
-msgstr "Es desconeix el mecanisme d'autenticació"
-
-#: ../src/goabackend/goatelepathyprovider.c:172
-#, c-format
-msgid "Telepathy chat account not found"
-msgstr "No s'ha trobat cap compte de xat del Telepathy"
-
-#: ../src/goabackend/goatelepathyprovider.c:434
-#, c-format
-msgid "Failed to create a user interface for %s"
-msgstr "No s'ha pogut crear una interfície d'usuari per a %s"
-
-#: ../src/goabackend/goatelepathyprovider.c:540
-msgid "Connection Settings"
-msgstr "Paràmetres de la connexió"
-
-#: ../src/goabackend/goatelepathyprovider.c:646
-msgid "Personal Details"
-msgstr "Dades personals"
-
-#: ../src/goabackend/goatelepathyprovider.c:652
-msgid "_OK"
-msgstr "_D'acord"
-
-#: ../src/goabackend/goatelepathyprovider.c:898
-msgid "Cannot save the connection parameters"
-msgstr "No es poden guardar els paràmetres de la connexió"
-
-#: ../src/goabackend/goatelepathyprovider.c:911
-msgid "Cannot save your personal information on the server"
-msgstr "No es pot guardar la vostra informació personal al servidor"
-
-#. Connection Settings button
-#: ../src/goabackend/goatelepathyprovider.c:956
-msgid "_Connection Settings"
-msgstr "Paràmetres de la _connexió"
-
-#. Edit Personal Information button
-#: ../src/goabackend/goatelepathyprovider.c:960
-msgid "_Personal Details"
-msgstr "Dades _personals"
-
-#: ../src/goabackend/goatodoistprovider.c:58
-msgid "Todoist"
-msgstr "Todoist"
-
-#: ../src/goabackend/goautils.c:96
-msgid "Error logging into the account"
-msgstr "S'ha produït un error en iniciar la sessió"
-
-#: ../src/goabackend/goautils.c:140
-msgid "Credentials have expired"
-msgstr "Les credencials han vençut"
-
-#: ../src/goabackend/goautils.c:144
-msgid "Sign in to enable this account."
-msgstr "Inicia la sessió per habilitar este compte."
-
-#: ../src/goabackend/goautils.c:148
-msgid "_Sign In"
-msgstr "_Inicia la sessió"
-
-#: ../src/goabackend/goautils.c:280
-#, c-format
-msgid "A %s account already exists for %s"
-msgstr "Ja existeix un compte del %s per %s"
 
 #. Translators: this is the title of the "Add Account" and "Refresh
 #. * Account" dialogs. The %s is the name of the provider. eg.,
 #. * 'Google'.
 #.
-#: ../src/goabackend/goautils.c:333
+#: src/goabackend/goaproviderdialog.c:183
 #, c-format
 msgid "%s Account"
 msgstr "Compte %s"
 
+#: src/goabackend/goaproviderdialog.c:627
+msgid "Remove this Account?"
+msgstr "Voleu suprimir aquest compte?"
+
+#: src/goabackend/goaproviderdialog.c:628
+msgid ""
+"If you remove this Online Account you will have to connect to it again to "
+"use it with apps and services."
+msgstr ""
+"Si elimineu aquest compte en línia haureu de connectar-vos de nou per "
+"utilitzar-lo amb aplicacions i serveis."
+
+#: src/goabackend/goaproviderdialog.c:630
+msgid "_Cancel"
+msgstr "_Cancel·la"
+
+#: src/goabackend/goaproviderdialog.c:631
+msgid "_Remove"
+msgstr "Sup_rimeix"
+
+#: src/goabackend/goaproviderdialog.c:767
+msgid "An account with that name already exists"
+msgstr "Ja existeix un compte amb aquest nom"
+
+#: src/goabackend/goaproviderdialog.c:839
+msgid "Sign in to reconnect to this account"
+msgstr "Inicieu la sessió per tornar a connectar amb aquest compte"
+
+#: src/goabackend/goaproviderdialog.c:868
+msgid "_Account Description"
+msgstr "_Descripció del compte"
+
+#: src/goabackend/goaproviderdialog.c:940
+msgid "_Remove…"
+msgstr "Sup_rimeix…"
+
+#: src/goabackend/goaproviderdialog.c:1036
+msgid "_Sign In"
+msgstr "_Inicia la sessió"
+
+#: src/goabackend/goaproviderdialog.c:1098
+msgid "_Try Again"
+msgstr "_Torna-ho a intentar"
+
+#: src/goabackend/goaproviderdialog.c:1102
+msgid "_Ignore"
+msgstr "_Ignora"
+
+#: src/goabackend/goaproviderdialog.c:1374
+msgid "Dialog was dismissed"
+msgstr "S'ha descartat el diàleg"
+
 #. TODO: more specific
-#: ../src/goabackend/goautils.c:387
+#: src/goabackend/goasmtpauth.c:164
+#, c-format
+msgid "TLS not available"
+msgstr "El TLS no està disponible"
+
+#: src/goabackend/goasmtpauth.c:481
+#, c-format
+msgid "Unknown authentication mechanism"
+msgstr "Es desconeix el mecanisme d'autenticació"
+
+#: src/goabackend/goautils.c:80
+#, c-format
+msgid "A %s account already exists for %s"
+msgstr "Ja existeix un compte del %s per %s"
+
+#. TODO: more specific
+#: src/goabackend/goautils.c:193
 msgid "Failed to delete credentials from the keyring"
 msgstr "No s'han pogut suprimir les credencials de l'anell de claus"
 
 #. TODO: more specific
-#: ../src/goabackend/goautils.c:435
+#: src/goabackend/goautils.c:241
 msgid "Failed to retrieve credentials from the keyring"
 msgstr "No s'han pogut recuperar les credencials de l'anell de claus"
 
 #. TODO: more specific
-#: ../src/goabackend/goautils.c:445
+#: src/goabackend/goautils.c:251
 msgid "No credentials found in the keyring"
 msgstr "No s'han trobat credencials a l'anell de claus"
 
-#: ../src/goabackend/goautils.c:458
+#: src/goabackend/goautils.c:264
 msgid "Error parsing result obtained from the keyring: "
 msgstr ""
 "S'ha produït un error en analitzar el resultat obtingut de l'anell de claus: "
 
 #. Translators: The %s is the type of the provider, e.g. 'google' or 'yahoo'
-#: ../src/goabackend/goautils.c:499
+#: src/goabackend/goautils.c:305
 #, c-format
 msgid "GOA %s credentials for identity %s"
 msgstr "Credencials de %s del GOA per a la identitat %s"
 
 #. TODO: more specific
-#: ../src/goabackend/goautils.c:516
+#: src/goabackend/goautils.c:322
 msgid "Failed to store credentials in the keyring"
 msgstr "No s'han pogut emmagatzemar les credencials a l'anell de claus"
 
-#: ../src/goabackend/goautils.c:870
-msgid "Cannot resolve hostname"
-msgstr "No s'ha pogut resoldre el nom de la màquina"
+#: src/goabackend/goautils.c:800
+msgid "Not found"
+msgstr "No s'ha trobat"
 
-#: ../src/goabackend/goautils.c:874
-msgid "Cannot resolve proxy hostname"
-msgstr "No s'ha pogut resoldre el nom del servidor intermediari"
-
-#: ../src/goabackend/goautils.c:879
-msgid "Cannot find WebDAV endpoint"
-msgstr "No s'ha pogut trobar el punt final WebDAV"
-
-#: ../src/goabackend/goautils.c:888
+#: src/goabackend/goautils.c:814
 #, c-format
 msgid "Code: %u — Unexpected response from server"
 msgstr "Codi: %u — resposta inesperada del servidor"
 
-#: ../src/goabackend/goautils.c:904
+#: src/goabackend/goautils.c:839
 msgid "The signing certificate authority is not known."
 msgstr "Es desconeix l'autoritat de certificació que signa."
 
-#: ../src/goabackend/goautils.c:908
+#: src/goabackend/goautils.c:843
 msgid ""
 "The certificate does not match the expected identity of the site that it was "
 "retrieved from."
@@ -784,173 +703,147 @@ msgstr ""
 "El certificat no coincideix amb la identitat que s'esperava del lloc del "
 "qual s'ha recollit."
 
-#: ../src/goabackend/goautils.c:913
+#: src/goabackend/goautils.c:848
 msgid "The certificate’s activation time is still in the future."
 msgstr "La data d'activació del certificat és en el futur."
 
-#: ../src/goabackend/goautils.c:917
+#: src/goabackend/goautils.c:852
 msgid "The certificate has expired."
-msgstr "El certificat ha vençut."
+msgstr "El certificat ha vençut."
 
-#: ../src/goabackend/goautils.c:921
+#: src/goabackend/goautils.c:856
 msgid "The certificate has been revoked."
 msgstr "S'ha revocat el certificat."
 
-#: ../src/goabackend/goautils.c:925
+#: src/goabackend/goautils.c:860
 msgid "The certificate’s algorithm is considered insecure."
 msgstr "L'algorisme del certificat es considera insegur."
 
-#: ../src/goabackend/goautils.c:929
+#: src/goabackend/goautils.c:866
 msgid "Invalid certificate."
 msgstr "El certificat no és vàlid."
 
 #. TODO: more specific
-#: ../src/goabackend/goautils.c:964
+#: src/goabackend/goautils.c:901
 #, c-format
 msgid "Did not find %s with identity “%s” in credentials"
 msgstr "No s'ha trobat %s per la identitat «%s» a les credencials"
 
-#. translators: %s here is the address of the web page
-#: ../src/goabackend/goawebview.c:95
-#, c-format
-msgid "Loading “%s”…"
-msgstr "S'està carregant «%s»…"
+#: src/goabackend/goawebdavprovider.c:399
+msgid "Calendar, Contacts and Files"
+msgstr "Calendari, contactes i fitxers"
 
-#: ../src/goabackend/goawindowsliveprovider.c:56
-msgid "Microsoft"
-msgstr "Microsoft"
+#: src/goabackend/goawebdavprovider.c:400
+msgid ""
+"Add a calendar, contacts and files account by entering your WebDAV server "
+"and account details"
+msgstr ""
+"Afig un compte de calendari, contactes i fitxers proporcionant un servidor "
+"WebDAV i els detalls del compte"
 
-#: ../src/goaidentity/goaidentityservice.c:569
+#: src/goabackend/goawebdavprovider.c:414
+msgid "Server Addresses (Optional)"
+msgstr "Adreces del servidor (opcionals)"
+
+#: src/goabackend/goawebdavprovider.c:415
+msgid "Files"
+msgstr "Fitxers"
+
+#: src/goabackend/goawebdavprovider.c:416
+msgid "Calendar (CalDAV)"
+msgstr "Calendari (CalDAV)"
+
+#: src/goabackend/goawebdavprovider.c:417
+msgid "Contacts (CardDAV)"
+msgstr "Contactes (CardDAV)"
+
+#: src/goaidentity/goaidentityservice.c:565
 msgid "Initial secret key is invalid"
 msgstr "La clau inicial secreta no és vàlida"
 
-#: ../src/goaidentity/goaidentityservice.c:1089
+#. TODO: more specific
+#: src/goaidentity/goaidentityservice.c:787
+#, c-format
+msgid "Couldn't get GoaObject for object path %s"
+msgstr "No s'ha pogut obtindre un camí per l'objecte GoaObject %s"
+
+#: src/goaidentity/goaidentityservice.c:1120
 #, c-format
 msgid "The network realm %s needs some information to sign you in."
-msgstr "El regne de xarxa %s necessita informació per poder deixar-vos entrar."
-
-#: ../src/goaidentity/goakerberosidentity.c:276
-#: ../src/goaidentity/goakerberosidentity.c:285
-#: ../src/goaidentity/goakerberosidentity.c:713
-msgid "Could not find identity in credential cache: %k"
-msgstr "No s'ha pogut trobar la identitat a la memòria cau de credencials: %k"
-
-#: ../src/goaidentity/goakerberosidentity.c:727
-msgid "Could not find identity credentials in cache: %k"
 msgstr ""
-"No s'han pogut trobar les credencials de la identitat a la memòria cau: %k"
+"El regne de xarxa %s necessita informació per a poder deixar-vos entrar."
 
-#: ../src/goaidentity/goakerberosidentity.c:779
-msgid "Could not sift through identity credentials in cache: %k"
+#: src/goaidentity/goakerberosidentity.c:294
+#: src/goaidentity/goakerberosidentity.c:302
+#: src/goaidentity/goakerberosidentity.c:696
+msgid "Could not find identity in credential cache: "
+msgstr "No s'ha pogut trobar la identitat a la memòria cau de credencials: "
+
+#: src/goaidentity/goakerberosidentity.c:708
+msgid "Could not find identity credentials in cache: "
+msgstr ""
+"No s'han pogut trobar les credencials de la identitat a la memòria cau: "
+
+#: src/goaidentity/goakerberosidentity.c:752
+msgid "Could not sift through identity credentials in cache: "
 msgstr ""
 "No s'han pogut examinar amb detall les credencials d'identitat de la memòria "
-"cau: %k"
+"cau: "
 
-#: ../src/goaidentity/goakerberosidentity.c:797
-msgid "Could not finish up sifting through identity credentials in cache: %k"
+#: src/goaidentity/goakerberosidentity.c:764
+msgid "Could not finish up sifting through identity credentials in cache: "
 msgstr ""
 "No s'ha pogut finalitzar l'examinació en detall de les credencials "
-"d'identitat de la memòria cau: %k"
+"d'identitat de la memòria cau: "
 
-#: ../src/goaidentity/goakerberosidentity.c:1111
+#: src/goaidentity/goakerberosidentity.c:1407
 #, c-format
 msgid "No associated identification found"
 msgstr "No s'ha trobat cap identificació associada"
 
-#: ../src/goaidentity/goakerberosidentity.c:1194
-msgid "Could not create credential cache: %k"
-msgstr "No s'ha pogut crear la memòria cau de credencials: %k"
+#: src/goaidentity/goakerberosidentity.c:1536
+msgid "Could not create credential cache: "
+msgstr "No s'ha pogut crear la memòria cau de credencials: "
 
-#: ../src/goaidentity/goakerberosidentity.c:1228
-msgid "Could not initialize credentials cache: %k"
-msgstr "No s'ha pogut inicialitzar la memòria cau de credencials: %k"
+#: src/goaidentity/goakerberosidentity.c:1576
+msgid "Could not initialize credentials cache: "
+msgstr "No s'ha pogut inicialitzar la memòria cau de credencials: "
 
-#: ../src/goaidentity/goakerberosidentity.c:1245
-msgid "Could not store new credentials in credentials cache: %k"
+#: src/goaidentity/goakerberosidentity.c:1589
+msgid "Could not store new credentials in credentials cache: "
 msgstr ""
 "No s'han pogut emmagatzemar les credencials noves a la memòria cau de "
-"credencials: %k"
+"credencials: "
 
-#: ../src/goaidentity/goakerberosidentity.c:1540
+#: src/goaidentity/goakerberosidentity.c:1825
 #, c-format
-msgid "Could not renew identity: Not signed in"
-msgstr "No s'ha pogut renovar la identitat: no heu entrat"
+msgid "Not signed in"
+msgstr "No heu iniciat la sessió"
 
-#: ../src/goaidentity/goakerberosidentity.c:1552
-msgid "Could not renew identity: %k"
-msgstr "No s'ha pogut renovar la identitat: %k"
+#: src/goaidentity/goakerberosidentity.c:1838
+msgid "Could not get the default principal: "
+msgstr "No s'ha pogut obtindre el principal predeterminat: "
 
-#: ../src/goaidentity/goakerberosidentity.c:1569
-msgid "Could not get new credentials to renew identity %s: %k"
+#: src/goaidentity/goakerberosidentity.c:1851
+#, c-format
+msgid "Could not get renewed credentials from the KDC for identity %s: "
 msgstr ""
-"No s'han pogut obtindre les credencials noves per renovar la identitat %s: %k"
+"No s'han pogut obtindre les credencials renovades del KDC per a la identitat "
+"%s: "
 
-#: ../src/goaidentity/goakerberosidentity.c:1611
-msgid "Could not erase identity: %k"
-msgstr "No s'ha pogut suprimir la identitat: %k"
+#: src/goaidentity/goakerberosidentity.c:1899
+msgid "Could not erase identity: "
+msgstr "No s'ha pogut suprimir la identitat: "
 
-#: ../src/goaidentity/goakerberosidentitymanager.c:750
+#: src/goaidentity/goakerberosidentitymanager.c:955
 msgid "Could not find identity"
 msgstr "No s'ha pogut trobar la identitat"
 
-#: ../src/goaidentity/goakerberosidentitymanager.c:842
+#: src/goaidentity/goakerberosidentitymanager.c:1038
 msgid "Could not create credential cache for identity"
 msgstr "No s'ha pogut crear la memòria cau de credencials per la identitat"
 
-#~ msgid "org.gnome.OnlineAccounts.Mail is not available"
-#~ msgstr "L'org.gnome.OnlineAccounts.Mail no està disponible"
-
-#~ msgid "Failed to parse email address"
-#~ msgstr "No s'ha pogut analitzar el correu electrònic"
-
-#~ msgid "Cannot do SMTP authentication without a domain"
-#~ msgstr "No es pot realitzar una autenticació SMTP sense un domini"
-
-#~ msgid "Did not find smtp-password in credentials"
-#~ msgstr "No s'ha trobat la contrasenya d'SMTP a les credencials"
-
-#~ msgid "Cannot do SMTP authentication without a password"
-#~ msgstr "No es pot realitzar una autenticació SMTP sense una contrasenya"
-
-#~ msgid "initial secret passed before secret key exchange"
-#~ msgstr ""
-#~ "s'ha passat el secret inicial abans de l'intercanvi de les claus secretes"
-
-#~ msgid "ownCloud"
-#~ msgstr "ownCloud"
-
-#~ msgid "Failed to initialize a GOA client"
-#~ msgstr "No s'ha pogut inicialitzar un client del GOA"
-
-#~ msgid "Did not find password with identity ‘%s’ in credentials"
-#~ msgstr ""
-#~ "No s'ha trobat la contrasenya per la identitat «%s» a les credencials"
-
-#~ msgid "Windows Live"
-#~ msgstr "Windows Live"
-
-#~ msgid "Yahoo"
-#~ msgstr "Yahoo"
-
-#~ msgid "Expected status 200 when requesting name, instead got status %d (%s)"
-#~ msgstr ""
-#~ "S'esperava l'estat 200 en sol·licitar el nom, però s'ha rebut l'estat %d "
-#~ "(%s)"
-
-#~ msgid ""
-#~ "Paste authorization code obtained from the <a href=\"%s\">authorization "
-#~ "page</a>:"
-#~ msgstr ""
-#~ "Enganxa el codi d'autorització que s'ha obtingut des de la <a href=\"%s"
-#~ "\">pàgina d'autorització</a>:"
-
-#~ msgid "Paste token obtained from the <a href=\"%s\">authorization page</a>:"
-#~ msgstr ""
-#~ "Enganxa el testimoni que s'ha obtingut des de la <a href=\"%s\">pàgina "
-#~ "d'autorització</a>:"
-
-#~ msgid "Time"
-#~ msgstr "Temps"
-
-#~ msgid "Time to fire"
-#~ msgstr "Temps en que ha de sonar"
+#: src/goaidentity/goalinuxnotificationstream.c:58
+#, c-format
+msgid "Error closing file descriptor: %s"
+msgstr "Hi ha hagut un error al tancar el descriptor de fitxer: %s"
