@@ -35,7 +35,7 @@ msgstr "Upozornenia zobrazované démonom Účtov služieb"
 #: src/daemon/goadaemon.c:1168 src/daemon/goadaemon.c:1489
 #, c-format
 msgid "Failed to find a provider for: %s"
-msgstr "Zlyhalo nájdenie poskytovateľa pre: %s"
+msgstr "Nepodarilo sa nájsť poskytovateľa pre: %s"
 
 #: src/daemon/goadaemon.c:1432
 msgid "IsLocked property is set for account"
@@ -49,15 +49,15 @@ msgstr "Vlastnosť „ProviderType“ nie je pre účet nastavená"
 #: src/daemon/goadaemon.c:1640
 #, c-format
 msgid "Failed to sign in to “%s”"
-msgstr "Zlyhalo prihlásenie do účtu „%s“"
+msgstr "Nepodarilo sa prihlásiť do účtu „%s“"
 
 #: src/daemon/goadaemon.c:1645
 msgid "Failed to sign in to multiple accounts"
-msgstr "Zlyhalo prihlásenie do viacerých účtov"
+msgstr "Nepodarilo sa prihlásiť do viacerých účtov"
 
 #: src/daemon/goadaemon.c:1661
 msgid "Account Action Required"
-msgstr "Vyžaduje sa akcia s účtom"
+msgstr "Účet vyžaduje zásah"
 
 #: src/goabackend/goaauthflowbutton.c:148
 #: src/goabackend/goaproviderdialog.c:840
@@ -70,11 +70,11 @@ msgstr "_Kopírovať odkaz"
 
 #: src/goabackend/goaauthflowbutton.c:173
 msgid "Copy the authorization URL to continue with a specific web browser."
-msgstr ""
-"Skopírujte autorizačný odkaz URL na pokračovanie vo webovom prehliadači."
+msgstr "Skopírujte autorizačnú adresu URL, ak chcete pokračovať v konkrétnom webovom prehliadači."
 
 #: src/goabackend/goadavclient.c:778 src/goabackend/goakerberosprovider.c:318
 #: src/goabackend/goaprovider.c:1078
+#, c-format
 msgid "Unknown error"
 msgstr "Neznáma chyba"
 
@@ -83,6 +83,7 @@ msgstr "Neznáma chyba"
 #: src/goabackend/goakerberosprovider.c:290
 #: src/goabackend/goakerberosprovider.c:312 src/goabackend/goasmtpauth.c:102
 #: src/goabackend/goasmtpauth.c:473 src/goabackend/goautils.c:808
+#, c-format
 msgid "Authentication failed"
 msgstr "Zlyhalo overenie totožnosti"
 
@@ -99,8 +100,9 @@ msgstr "Neplatný odkaz URI: %s"
 
 #. TODO: more specific
 #: src/goabackend/goaewsclient.c:278
+#, c-format
 msgid "Failed to parse autodiscover response XML"
-msgstr "Zlyhala analýza XML odpovede autopreskúmania"
+msgstr "Nepodarilo sa spracovať odpoveď XML automatického zisťovania"
 
 #. TODO: more specific
 #. Translators: the parameter is an XML element name.
@@ -108,12 +110,13 @@ msgstr "Zlyhala analýza XML odpovede autopreskúmania"
 #: src/goabackend/goaewsclient.c:319
 #, c-format
 msgid "Failed to find “%s” element"
-msgstr "Zlyhalo nájdenie prvku „%s“"
+msgstr "Nepodarilo sa nájsť prvok „%s“"
 
 #. TODO: more specific
 #: src/goabackend/goaewsclient.c:340
+#, c-format
 msgid "Failed to find ASUrl in autodiscover response"
-msgstr "Zlyhalo nájdenie ASUrl v odpovedi automatického preskúmania"
+msgstr "Nepodarilo sa nájsť ASUrl v odpovedi automatického zisťovania"
 
 # provider name
 #: src/goabackend/goaexchangeprovider.c:52
@@ -159,9 +162,7 @@ msgstr "_Heslo"
 msgid ""
 "Exchange account details will be auto-detected from your email address when "
 "possible"
-msgstr ""
-"Podrobnosti o účte Exchange budú automaticky rozpoznané z vašej emailovej "
-"adresy, ak je to možné"
+msgstr "Podrobnosti o účte Exchange sa podľa možností automaticky zistia z vašej e-mailovej adresy"
 
 #: src/goabackend/goaexchangeprovider.c:405
 msgid "Account Details"
@@ -192,13 +193,12 @@ msgstr "Fedora"
 #: src/goabackend/goafedoraprovider.c:167
 #: src/goabackend/goakerberosprovider.c:557
 msgid "Access restricted web and network resources for your organization"
-msgstr ""
-"Pristupujte k obmedzeným webovým a sieťovým prostriedkom vašej spoločnosti"
+msgstr "Získajte prístup k webovým a sieťovým prostriedkom vyhradeným pre vašu organizáciu"
 
 #: src/goabackend/goafedoraprovider.c:337
 #, c-format
 msgid "Failed to get principal from user name “%s”"
-msgstr "Zlyhalo získanie splnomocniteľa z používateľského mena „%s“"
+msgstr "Nepodarilo sa získať identitu Kerberos z používateľského mena „%s“"
 
 # provider name
 #: src/goabackend/goagoogleprovider.c:57
@@ -211,9 +211,7 @@ msgstr "Google"
 #, c-format
 msgid ""
 "Expected status 200 when requesting your identity, instead got status %d (%s)"
-msgstr ""
-"Bol očakávaný stav 200 pri požadovaní vašej identity, miesto toho prišiel "
-"stav %d (%s)"
+msgstr "Pri požiadavke na vašu identitu sa očakával stav 200, ale server vrátil stav %d (%s)"
 
 #. TODO: more specific
 #: src/goabackend/goagoogleprovider.c:231
@@ -230,16 +228,19 @@ msgstr ""
 #: src/goabackend/goaowncloudprovider.c:538
 #: src/goabackend/goaowncloudprovider.c:548
 #: src/goabackend/goaowncloudprovider.c:568 src/goabackend/goautils.c:136
+#, c-format
 msgid "Could not parse response"
 msgstr "Nepodarilo sa analyzovať odpoveď"
 
 #. TODO: more specific
 #: src/goabackend/goaimapauthlogin.c:84 src/goabackend/goaoauth2provider.c:1346
 #: src/goabackend/goasmtpauth.c:149
+#, c-format
 msgid "Service not available"
 msgstr "Služba nie je dostupná"
 
 #: src/goabackend/goaimapauthlogin.c:157 src/goabackend/goasmtpauth.c:616
+#, c-format
 msgid "Server does not support STARTTLS"
 msgstr "Server nepodporuje STARTTLS"
 
@@ -282,17 +283,17 @@ msgstr "STARTTLS po pripojení"
 #. GOA_TLS_TYPE_STARTTLS
 #: src/goabackend/goaimapsmtpprovider.c:695
 msgid "SSL on a dedicated port"
-msgstr "SSL na dedikovanom porte"
+msgstr "SSL na vyhradenom porte"
 
 # Label
 #: src/goabackend/goaimapsmtpprovider.c:700
 #: src/goabackend/goaimapsmtpprovider.c:1454
 msgid "Email"
-msgstr "Email"
+msgstr "E-mail"
 
 #: src/goabackend/goaimapsmtpprovider.c:701
 msgid "Connect to an email account"
-msgstr "Pripojte sa k emailovému účtu"
+msgstr "Pripojte sa k e-mailovému účtu"
 
 #: src/goabackend/goaimapsmtpprovider.c:705
 msgid "_Name"
@@ -302,9 +303,7 @@ msgstr "_Meno"
 msgid ""
 "IMAP and SMTP details will be auto-detected from your service provider when "
 "possible"
-msgstr ""
-"Podrobnosti o IMAP a SMTP budú automaticky rozpoznané od vášho poskytovateľa "
-"služby, ak je to možné"
+msgstr "Podrobnosti o IMAP a SMTP sa podľa možností automaticky zistia od vášho poskytovateľa služby"
 
 #. IMAP
 #: src/goabackend/goaimapsmtpprovider.c:747
@@ -323,7 +322,7 @@ msgstr "Šifrovanie"
 
 #: src/goabackend/goaimapsmtpprovider.c:784
 msgid "Example server: imap.example.com"
-msgstr "Príklad serveru: imap.priklad.sk"
+msgstr "Príklad servera: imap.priklad.sk"
 
 #. SMTP
 #: src/goabackend/goaimapsmtpprovider.c:791
@@ -337,7 +336,7 @@ msgstr "_Server SMTP"
 
 #: src/goabackend/goaimapsmtpprovider.c:828
 msgid "Example server: smtp.example.com"
-msgstr "Príklad serveru: smtp.priklad.sk"
+msgstr "Príklad servera: smtp.priklad.sk"
 
 #: src/goabackend/goaimapsmtpprovider.c:1445
 msgid "Name"
@@ -357,30 +356,30 @@ msgstr "Kerberos"
 
 #: src/goabackend/goakerberosprovider.c:560
 msgid "_Principal"
-msgstr "S_plnomocniteľ"
+msgstr "_Identita Kerberos"
 
 #: src/goabackend/goakerberosprovider.c:561
 msgid "Example principal: user@EXAMPLE.COM"
-msgstr "Príklad splnomocniteľa: pouzivatel@PRIKLAD.SK"
+msgstr "Príklad identity Kerberos: pouzivatel@PRIKLAD.SK"
 
 #: src/goabackend/goakerberosprovider.c:1249
+#, c-format
 msgid "Ticketing is disabled for account"
-msgstr "Vydávanie lístkov je pre tento účet zakázané"
+msgstr "Vydávanie lístkov Kerberos je pre tento účet vypnuté"
 
 # PM: http://sospreskoly.org/kerberos principal = splnomocniteľ
 # principal, http://web.mit.edu/kerberos/krb5-1.5/krb5-1.5.4/doc/krb5-user/What-is-a-Kerberos-Principal_003f.html
 #: src/goabackend/goakerberosprovider.c:1272
 #, c-format
 msgid "Could not find saved credentials for principal “%s” in keyring"
-msgstr ""
-"Nepodarilo sa nájsť uložené poverenia pre splnomocniteľa „%s“ v zväzku kľúčov"
+msgstr "Nepodarilo sa nájsť uložené prihlasovacie údaje pre identitu Kerberos „%s“ vo zväzku kľúčov"
 
 # PM: http://sospreskoly.org/kerberos principal = splnomocniteľ
 # principal, http://web.mit.edu/kerberos/krb5-1.5/krb5-1.5.4/doc/krb5-user/What-is-a-Kerberos-Principal_003f.html
 #: src/goabackend/goakerberosprovider.c:1288
 #, c-format
 msgid "Did not find password for principal “%s” in credentials"
-msgstr "Nepodarilo sa nájsť heslo pre splnomocniteľa „%s“ v povereniach"
+msgstr "V prihlasovacích údajoch sa nenašlo heslo pre identitu Kerberos „%s“"
 
 # PM: http://sospreskoly.org/kerberos realm = pôsobisko
 # Realm je termin, http://web.mit.edu/kerberos/krb5-1.5/krb5-1.5.4/doc/krb5-user/What-is-a-Kerberos-Principal_003f.html
@@ -388,7 +387,7 @@ msgstr "Nepodarilo sa nájsť heslo pre splnomocniteľa „%s“ v povereniach"
 #: src/goabackend/goakerberosprovider.c:1478
 #: src/goaidentity/goaidentityservice.c:1115
 msgid "Log In to Realm"
-msgstr "Prihlásenie do pôsobiska"
+msgstr "Prihlásenie do oblasti overovania"
 
 # prompt description
 #: src/goabackend/goakerberosprovider.c:1479
@@ -405,13 +404,14 @@ msgid "Operation was cancelled"
 msgstr "Operácia bola zrušená"
 
 #: src/goabackend/goakerberosprovider.c:1672
+#, c-format
 msgid "Identity service returned invalid key"
 msgstr "Identifikačná služba vrátila neplatný kľúč"
 
 #: src/goabackend/goamailclient.c:853
 #, c-format
 msgid "Invalid email address “%s”"
-msgstr "Neplatná emailová adresa „%s“"
+msgstr "Neplatná e-mailová adresa „%s“"
 
 # provider name
 #: src/goabackend/goamsgraphprovider.c:65
@@ -421,23 +421,20 @@ msgstr "Microsoft 365"
 #. provider name
 #: src/goabackend/goamsgraphprovider.c:488
 msgid "Connect to Microsoft 365 to access email, calendars, contacts and files"
-msgstr ""
-"Pripojte sa k službe Microsoft 365 a pristupujte k emailom, kalendárom, "
-"kontaktom a súborom"
+msgstr "Pripojte sa k službe Microsoft 365 a získajte prístup k e-mailom, kalendárom, kontaktom a súborom"
 
 #: src/goabackend/goamsgraphprovider.c:492
 msgid "Use Organization Account"
-msgstr "Použiť účet spoločnosti"
+msgstr "Použiť účet organizácie"
 
 #: src/goabackend/goamsgraphprovider.c:493
 msgid "Connect using details from an organization or developer account"
-msgstr ""
-"Pripojte sa pomocou podrobností od vašej spoločnosti alebo účtom vývojára"
+msgstr "Pripojte sa pomocou údajov účtu organizácie alebo vývojárskeho účtu"
 
 #. Translators: See https://learn.microsoft.com/globalization/reference/microsoft-terminology
 #: src/goabackend/goamsgraphprovider.c:500
 msgid "Enter the details provided by your organization"
-msgstr "Zadajte podrobnosti poskytnuté vašou spoločnosťou"
+msgstr "Zadajte údaje poskytnuté vašou organizáciou"
 
 #: src/goabackend/goamsgraphprovider.c:502
 msgid "_Client ID (Optional)"
@@ -456,18 +453,16 @@ msgstr "Príklad ID: 00000000-0000-0000-0000-000000000000"
 #, c-format
 msgid ""
 "Expected status 200 when requesting access token, instead got status %d (%s)"
-msgstr ""
-"Bol očakávaný stav 200 pri požadovaní prístupového reťazca, miesto toho "
-"prišiel stav %d (%s)"
+msgstr "Pri požiadavke na prístupový token sa očakával stav 200, ale server vrátil stav %d (%s)"
 
 # PM: asi Odpoveď pri overení totožnosti bola, pokial viem snažíme sa vyhýbať cudzím slovám ako autorizačný, prejdite aj ostatné reťazce
 #: src/goabackend/goaoauth2provider.c:907
 msgid "Authorization response: "
-msgstr "Odpoveď pri potvrdzovaní prístupu: "
+msgstr "Odpoveď autorizácie: "
 
 #: src/goabackend/goaoauth2provider.c:1047
 msgid "Error getting an Access Token: "
-msgstr "Chyba pri získavaní prístupového reťazca: "
+msgstr "Chyba pri získavaní prístupového tokenu: "
 
 #: src/goabackend/goaoauth2provider.c:1063
 msgid "Error getting identity: "
@@ -476,7 +471,7 @@ msgstr "Chyba pri získavaní identity: "
 #: src/goabackend/goaoauth2provider.c:1101
 #, c-format
 msgid "Sign in to %s with your browser"
-msgstr "Prihláste sa do účtu %s pomocou vášho prehliadača"
+msgstr "Prihláste sa do účtu %s pomocou svojho prehliadača"
 
 #: src/goabackend/goaoauth2provider.c:1614
 #: src/goabackend/goaoauth2provider.c:1786
@@ -488,16 +483,17 @@ msgstr "Skopírované do schránky"
 #: src/goabackend/goaowncloudprovider.c:1139
 #, c-format
 msgid "Was asked to log in as %s, but logged in as %s"
-msgstr "Bolo požadované prihlásenie ako %s, prihlásený ste ale ako %s"
+msgstr "Požadovalo sa prihlásenie ako %s, ale prihlásili ste sa ako %s"
 
 #: src/goabackend/goaoauth2provider.c:1980
+#, c-format
 msgid "Credentials do not contain access_token"
-msgstr "Poverenia neobsahujú access_token"
+msgstr "Prihlasovacie údaje neobsahujú access_token"
 
 #: src/goabackend/goaoauth2provider.c:2024
 #, c-format
 msgid "Failed to refresh access token (%s, %d): "
-msgstr "Zlyhalo obnovenie prístupového reťazca (%s, %d): "
+msgstr "Nepodarilo sa obnoviť prístupový token (%s, %d): "
 
 #: src/goabackend/goaowncloudprovider.c:65
 #: src/goabackend/goaowncloudprovider.c:849
@@ -510,7 +506,7 @@ msgstr "Nepodporované"
 
 #: src/goabackend/goaowncloudprovider.c:850
 msgid "Add a Nextcloud account by providing your server address"
-msgstr "Pridajte účet služby Nextcloud poskytnutím vašej adresy servera"
+msgstr "Pridajte účet služby Nextcloud zadaním adresy svojho servera"
 
 # Label
 #: src/goabackend/goaowncloudprovider.c:853
@@ -584,7 +580,7 @@ msgstr "Úlo_hy"
 
 #: src/goabackend/goaprovider.c:1065
 msgid "Account is disabled"
-msgstr "Účet je zakázaný"
+msgstr "Účet je vypnutý"
 
 #: src/goabackend/goaprovider.c:1097
 #, c-format
@@ -635,7 +631,7 @@ msgstr "Prihlásením sa opätovne pripojíte k tomuto účtu"
 
 #: src/goabackend/goaproviderdialog.c:868
 msgid "_Account Description"
-msgstr "_Popis účtu"
+msgstr "_Opis účtu"
 
 #: src/goabackend/goaproviderdialog.c:940
 msgid "_Remove…"
@@ -657,14 +653,16 @@ msgstr "_Ignorovať"
 # MČ: odhadujem na reakciu na nevyplnený autorizačný kód.
 #: src/goabackend/goaproviderdialog.c:1374
 msgid "Dialog was dismissed"
-msgstr "Dialógové okno bolo odmietnuté"
+msgstr "Dialógové okno bolo zatvorené"
 
 #. TODO: more specific
 #: src/goabackend/goasmtpauth.c:164
+#, c-format
 msgid "TLS not available"
 msgstr "TLS nie je dostupné"
 
 #: src/goabackend/goasmtpauth.c:481
+#, c-format
 msgid "Unknown authentication mechanism"
 msgstr "Neznámy mechanizmus overenia totožnosti"
 
@@ -676,17 +674,17 @@ msgstr "Účet %s už pre používateľa %s existuje"
 #. TODO: more specific
 #: src/goabackend/goautils.c:193
 msgid "Failed to delete credentials from the keyring"
-msgstr "Zlyhalo odstránenie poverenia zo zväzku kľúčov"
+msgstr "Nepodarilo sa odstrániť prihlasovacie údaje zo zväzku kľúčov"
 
 #. TODO: more specific
 #: src/goabackend/goautils.c:241
 msgid "Failed to retrieve credentials from the keyring"
-msgstr "Zlyhalo získanie poverenia zo zväzku kľúčov"
+msgstr "Nepodarilo sa získať prihlasovacie údaje zo zväzku kľúčov"
 
 #. TODO: more specific
 #: src/goabackend/goautils.c:251
 msgid "No credentials found in the keyring"
-msgstr "Nenašli sa žiadne poverenia v zväzku kľúčov"
+msgstr "Vo zväzku kľúčov sa nenašli žiadne prihlasovacie údaje"
 
 #: src/goabackend/goautils.c:264
 msgid "Error parsing result obtained from the keyring: "
@@ -699,12 +697,12 @@ msgstr "Chyba pri analýze výsledku získaného zo zväzku kľúčov: "
 #: src/goabackend/goautils.c:305
 #, c-format
 msgid "GOA %s credentials for identity %s"
-msgstr "Poverenia GOA %s pre identitu %s"
+msgstr "Prihlasovacie údaje GOA %s pre identitu %s"
 
 #. TODO: more specific
 #: src/goabackend/goautils.c:322
 msgid "Failed to store credentials in the keyring"
-msgstr "Zlyhalo uloženie poverenia v zväzku kľúčov"
+msgstr "Nepodarilo sa uložiť prihlasovacie údaje do zväzku kľúčov"
 
 #: src/goabackend/goautils.c:800
 msgid "Not found"
@@ -717,7 +715,7 @@ msgstr "Kód: %u — Neočakávaná odpoveď od servera"
 
 #: src/goabackend/goautils.c:839
 msgid "The signing certificate authority is not known."
-msgstr "Autorita, ktorá podpísala certifikát nie je známa."
+msgstr "Certifikačná autorita, ktorá podpísala certifikát, nie je známa."
 
 #: src/goabackend/goautils.c:843
 msgid ""
@@ -730,7 +728,7 @@ msgstr ""
 # DK: fraza pouzita v module Epiphany
 #: src/goabackend/goautils.c:848
 msgid "The certificate’s activation time is still in the future."
-msgstr "Doposiaľ nenastal čas aktivácie certifikátu."
+msgstr "Platnosť certifikátu sa ešte nezačala."
 
 #: src/goabackend/goautils.c:852
 msgid "The certificate has expired."
@@ -739,7 +737,7 @@ msgstr "Platnosť certifikátu skončila."
 # DK:odmietnutý=použité v module Epiphany
 #: src/goabackend/goautils.c:856
 msgid "The certificate has been revoked."
-msgstr "Certifikát bol odmietnutý."
+msgstr "Platnosť certifikátu bola zrušená."
 
 #: src/goabackend/goautils.c:860
 msgid "The certificate’s algorithm is considered insecure."
@@ -753,7 +751,7 @@ msgstr "Neplatný certifikát."
 #: src/goabackend/goautils.c:901
 #, c-format
 msgid "Did not find %s with identity “%s” in credentials"
-msgstr "V povereniach sa nenašlo pole %s pre identitu „%s“"
+msgstr "V prihlasovacích údajoch sa nenašlo pole %s pre identitu „%s“"
 
 #: src/goabackend/goawebdavprovider.c:399
 msgid "Calendar, Contacts and Files"
@@ -763,9 +761,7 @@ msgstr "Kalendár, kontakty a súbory"
 msgid ""
 "Add a calendar, contacts and files account by entering your WebDAV server "
 "and account details"
-msgstr ""
-"Pridajte účet kalendára, kontaktov a súborov zadaním vášho servera WebDAV a "
-"podrobností o účte"
+msgstr "Pridajte účet pre kalendár, kontakty a súbory zadaním adresy servera WebDAV a údajov o účte"
 
 #: src/goabackend/goawebdavprovider.c:414
 msgid "Server Addresses (Optional)"
@@ -798,68 +794,65 @@ msgstr "Nepodarilo sa získať GoaObject pre cestu objektu %s"
 #: src/goaidentity/goaidentityservice.c:1120
 #, c-format
 msgid "The network realm %s needs some information to sign you in."
-msgstr ""
-"Sieťové pôsobisko %s vyžaduje nejaké informácie kvôli vášmu prihláseniu."
+msgstr "Sieťová oblasť overovania %s vyžaduje ďalšie údaje na vaše prihlásenie."
 
 #: src/goaidentity/goakerberosidentity.c:294
 #: src/goaidentity/goakerberosidentity.c:302
 #: src/goaidentity/goakerberosidentity.c:696
 msgid "Could not find identity in credential cache: "
-msgstr "Nepodarilo sa nájsť identitu vo vyrovnávacej pamäti poverení: "
+msgstr "Nepodarilo sa nájsť identitu vo vyrovnávacej pamäti prihlasovacích údajov: "
 
 #: src/goaidentity/goakerberosidentity.c:708
 msgid "Could not find identity credentials in cache: "
-msgstr "Nepodarilo sa nájsť poverenia identity vo vyrovnávacej pamäti: "
+msgstr "Nepodarilo sa nájsť prihlasovacie údaje identity vo vyrovnávacej pamäti: "
 
 # PK: nahlasil som bug
 # PM: zatiaľ to dáme takto, keď sa ku tomu vývojári vyjadria môžeme to zmenižť
 # * https://bugzilla.gnome.org/show_bug.cgi?id=685750
 #: src/goaidentity/goakerberosidentity.c:752
 msgid "Could not sift through identity credentials in cache: "
-msgstr ""
-"Nepodarilo sa vybrať spomedzi poverení identít uložených vo vyrovnávacej "
-"pamäti: "
+msgstr "Nepodarilo sa vybrať spomedzi prihlasovacích údajov identít uložených vo vyrovnávacej pamäti: "
 
 # PK: nahlasil som bug
 # * https://bugzilla.gnome.org/show_bug.cgi?id=685750
 #: src/goaidentity/goakerberosidentity.c:764
 msgid "Could not finish up sifting through identity credentials in cache: "
-msgstr ""
-"Nepodarilo sa dokončiť výber spomedzi poverení identít uložených vo "
-"vyrovnávacej pamäti: "
+msgstr "Nepodarilo sa dokončiť výber spomedzi prihlasovacích údajov identít uložených vo vyrovnávacej pamäti: "
 
 #: src/goaidentity/goakerberosidentity.c:1407
+#, c-format
 msgid "No associated identification found"
 msgstr "Nenašla sa priradená identifikácia"
 
 #: src/goaidentity/goakerberosidentity.c:1536
 msgid "Could not create credential cache: "
-msgstr "Nepodarilo sa vytvoriť vyrovnávaciu pamäť poverení: "
+msgstr "Nepodarilo sa vytvoriť vyrovnávaciu pamäť prihlasovacích údajov: "
 
 #: src/goaidentity/goakerberosidentity.c:1576
 msgid "Could not initialize credentials cache: "
-msgstr "Nepodarilo sa zaviesť vyrovnávaciu pamäť poverení: "
+msgstr "Nepodarilo sa zaviesť vyrovnávaciu pamäť prihlasovacích údajov: "
 
 #: src/goaidentity/goakerberosidentity.c:1589
 msgid "Could not store new credentials in credentials cache: "
-msgstr "Nepodarilo sa uložiť nové poverenia do vyrovnávacej pamäte poverení: "
+msgstr "Nepodarilo sa uložiť nové prihlasovacie údaje do vyrovnávacej pamäte prihlasovacích údajov: "
 
 #: src/goaidentity/goakerberosidentity.c:1825
+#, c-format
 msgid "Not signed in"
 msgstr "Neprihlásený"
 
 #: src/goaidentity/goakerberosidentity.c:1838
 msgid "Could not get the default principal: "
-msgstr "Nepodarilo sa získať predvoleného splnomocniteľa: "
+msgstr "Nepodarilo sa získať predvolenú identitu Kerberos: "
 
 #: src/goaidentity/goakerberosidentity.c:1851
 #, c-format
 msgid "Could not get renewed credentials from the KDC for identity %s: "
-msgstr "Nepodarilo sa získať obnovené poverenia z KDC pre identitu %s: "
+msgstr "Nepodarilo sa získať obnovené prihlasovacie údaje z KDC pre identitu %s: "
 
 #: src/goaidentity/goakerberosidentity.c:1899
 msgid "Could not erase identity: "
-msgstr "Nepodarilo sa zmazať identitu: "
+msgstr "Nepodarilo sa odstrániť identitu: "
 
 #: src/goaidentity/goakerberosidentitymanager.c:955
 msgid "Could not find identity"
@@ -867,7 +860,7 @@ msgstr "Nepodarilo sa nájsť identitu"
 
 #: src/goaidentity/goakerberosidentitymanager.c:1038
 msgid "Could not create credential cache for identity"
-msgstr "Nepodarilo sa vytvoriť vyrovnávaciu pamäť poverení pre identitu"
+msgstr "Nepodarilo sa vytvoriť vyrovnávaciu pamäť prihlasovacích údajov pre identitu"
 
 #: src/goaidentity/goalinuxnotificationstream.c:58
 #, c-format
