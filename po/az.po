@@ -2,20 +2,22 @@
 # Copyright (c) 2013 Rosetta Contributors and Canonical Ltd 2013
 # This file is distributed under the same license as the gnome-online-accounts package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2013.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-online-accounts\n"
-"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-04-11 23:50+0000\n"
-"PO-Revision-Date: 2026-10-06 17:44+0000\n"
-"Last-Translator: Nicat Məmmədov <n1c4t97@gmail.com>\n"
-"Language-Team: Azerbaijani <az@li.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-online-accounts/issues\n"
+"POT-Creation-Date: 2026-03-17 08:10+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Launchpad-Export-Date: 2026-10-08 12:29+0000\n"
-"X-Generator: Launchpad (build 46555f0dd369ca8a82bcfb94913ea540133323f9)\n"
 
 #: data/org.gnome.goa-daemon.desktop.in:3 src/daemon/goadaemon.c:1658
 msgid "Online Accounts"
@@ -53,30 +55,25 @@ msgstr "Birdən çox hesaba daxil oluna bilmədi"
 msgid "Account Action Required"
 msgstr "Hesab əməliyyatı tələb olunur"
 
-#: src/goabackend/goaauthflowbutton.c:148
-#: src/goabackend/goaproviderdialog.c:840
+#: src/goabackend/goaauthflowbutton.c:148 src/goabackend/goaproviderdialog.c:840
 msgid "_Sign In…"
 msgstr "_Daxil ol…"
 
 #: src/goabackend/goaauthflowbutton.c:162
 msgid "_Copy Link"
-msgstr "Keçidi _köçür"
+msgstr "Keçidi _kopyala"
 
 #: src/goabackend/goaauthflowbutton.c:173
 msgid "Copy the authorization URL to continue with a specific web browser."
-msgstr "Spesifik veb brauzerlə davam etmək üçün doğrulama URL-ini köçürün."
+msgstr "Spesifik veb səyyahla davam etmək üçün doğrulama URL-ini kopyalayın."
 
-#: src/goabackend/goadavclient.c:778 src/goabackend/goakerberosprovider.c:318
-#: src/goabackend/goaprovider.c:1078
+#: src/goabackend/goadavclient.c:778 src/goabackend/goakerberosprovider.c:318 src/goabackend/goaprovider.c:1078
 #, c-format
 msgid "Unknown error"
 msgstr "Bilinməyən xəta"
 
 #. TODO: more specific
-#: src/goabackend/goadavclient.c:1310 src/goabackend/goaimapauthlogin.c:104
-#: src/goabackend/goakerberosprovider.c:290
-#: src/goabackend/goakerberosprovider.c:312 src/goabackend/goasmtpauth.c:102
-#: src/goabackend/goasmtpauth.c:473 src/goabackend/goautils.c:808
+#: src/goabackend/goadavclient.c:1310 src/goabackend/goaimapauthlogin.c:104 src/goabackend/goakerberosprovider.c:290 src/goabackend/goakerberosprovider.c:312 src/goabackend/goasmtpauth.c:102 src/goabackend/goasmtpauth.c:473 src/goabackend/goautils.c:808
 #, c-format
 msgid "Authentication failed"
 msgstr "Kimli doğrulanması uğursuz oldu"
@@ -85,9 +82,7 @@ msgstr "Kimli doğrulanması uğursuz oldu"
 msgid "Cannot find WebDAV endpoint"
 msgstr "WebDAV son nöqtəsi tapıla bilmir"
 
-#: src/goabackend/goadavclient.c:1430 src/goabackend/goaoauth2provider.c:888
-#: src/goabackend/goaowncloudprovider.c:622
-#: src/goabackend/goawebdavprovider.c:648
+#: src/goabackend/goadavclient.c:1430 src/goabackend/goaoauth2provider.c:888 src/goabackend/goaowncloudprovider.c:622 src/goabackend/goawebdavprovider.c:648
 #, c-format
 msgid "Invalid URI: %s"
 msgstr "Etibarsız URI: %s"
@@ -100,8 +95,7 @@ msgstr "Autodiscover cavab XML-ini təhlil etmək mümkün olmadı"
 
 #. TODO: more specific
 #. Translators: the parameter is an XML element name.
-#: src/goabackend/goaewsclient.c:289 src/goabackend/goaewsclient.c:304
-#: src/goabackend/goaewsclient.c:319
+#: src/goabackend/goaewsclient.c:289 src/goabackend/goaewsclient.c:304 src/goabackend/goaewsclient.c:319
 #, c-format
 msgid "Failed to find “%s” element"
 msgstr "“%s” elementi tapılmadı"
@@ -119,53 +113,33 @@ msgstr "Microsoft Exchange"
 #. Translators: the first %s is the username
 #. * (eg., debarshi.ray@gmail.com or rishi), and the
 #. * (%s, %d) is the error domain and code.
-#. 
-#: src/goabackend/goaexchangeprovider.c:258
-#: src/goabackend/goawebdavprovider.c:304
+#: src/goabackend/goaexchangeprovider.c:258 src/goabackend/goawebdavprovider.c:304
 #, c-format
 msgid "Invalid password with username “%s” (%s, %d): "
 msgstr "“%s” istifadəçi adı üçün etibarsız şifrə (%s, %d): "
 
 #. provider name
 #: src/goabackend/goaexchangeprovider.c:389
-msgid ""
-"Connect to a Microsoft Exchange provider to access calendars, contacts and "
-"files"
-msgstr ""
-"Təqvimlərə, əlaqələrə və fayllara çatmaq üçün Microsoft Exchange "
-"təminatçısına bağlanın"
+msgid "Connect to a Microsoft Exchange provider to access calendars, contacts and files"
+msgstr "Təqvimlərə, əlaqələrə və fayllara çatmaq üçün Microsoft Exchange təminatçısına bağlanın"
 
-#: src/goabackend/goaexchangeprovider.c:392
-#: src/goabackend/goaimapsmtpprovider.c:706
+#: src/goabackend/goaexchangeprovider.c:392 src/goabackend/goaimapsmtpprovider.c:706
 msgid "_Email"
 msgstr "_E-poçt"
 
-#: src/goabackend/goaexchangeprovider.c:393
-#: src/goabackend/goafedoraprovider.c:171
-#: src/goabackend/goaimapsmtpprovider.c:707
-#: src/goabackend/goaimapsmtpprovider.c:750
-#: src/goabackend/goaimapsmtpprovider.c:794
-#: src/goabackend/goawebdavprovider.c:408
+#: src/goabackend/goaexchangeprovider.c:393 src/goabackend/goafedoraprovider.c:171 src/goabackend/goaimapsmtpprovider.c:707 src/goabackend/goaimapsmtpprovider.c:750 src/goabackend/goaimapsmtpprovider.c:794 src/goabackend/goawebdavprovider.c:408
 msgid "_Password"
 msgstr "_Şifrə"
 
 #: src/goabackend/goaexchangeprovider.c:394
-msgid ""
-"Exchange account details will be auto-detected from your email address when "
-"possible"
-msgstr ""
-"Mümkün olduqda, Exchange hesab təfərrüatları e-poçt ünvanınızdan avtomatik "
-"aşkar ediləcək"
+msgid "Exchange account details will be auto-detected from your email address when possible"
+msgstr "Mümkün olduqda, Exchange hesab təfərrüatları e-poçt ünvanınızdan avtomatik aşkar ediləcək"
 
 #: src/goabackend/goaexchangeprovider.c:405
 msgid "Account Details"
 msgstr "Hesab Məlumatları"
 
-#: src/goabackend/goaexchangeprovider.c:406
-#: src/goabackend/goafedoraprovider.c:170
-#: src/goabackend/goaimapsmtpprovider.c:749
-#: src/goabackend/goaimapsmtpprovider.c:793
-#: src/goabackend/goawebdavprovider.c:407
+#: src/goabackend/goaexchangeprovider.c:406 src/goabackend/goafedoraprovider.c:170 src/goabackend/goaimapsmtpprovider.c:749 src/goabackend/goaimapsmtpprovider.c:793 src/goabackend/goawebdavprovider.c:407
 msgid "User_name"
 msgstr "İstifadəçi _adı"
 
@@ -181,11 +155,9 @@ msgstr "Nümunə domen: example.com"
 msgid "Fedora"
 msgstr "Fedora"
 
-#: src/goabackend/goafedoraprovider.c:167
-#: src/goabackend/goakerberosprovider.c:557
+#: src/goabackend/goafedoraprovider.c:167 src/goabackend/goakerberosprovider.c:557
 msgid "Access restricted web and network resources for your organization"
-msgstr ""
-"Təşkilatınız üçün məhdudlaşdırılmış veb və şəbəkə resurslarına daxil olun"
+msgstr "Təşkilatınız üçün məhdudlaşdırılmış veb və şəbəkə resurslarına daxil olun"
 
 #: src/goabackend/goafedoraprovider.c:337
 #, c-format
@@ -196,37 +168,19 @@ msgstr "\"%s\" istifadəçi adından əsas kimliyi almaq mümkün olmadı"
 msgid "Google"
 msgstr "Google"
 
-#: src/goabackend/goagoogleprovider.c:212
-#: src/goabackend/goamsgraphprovider.c:185
+#: src/goabackend/goagoogleprovider.c:212 src/goabackend/goamsgraphprovider.c:185
 #, c-format
-msgid ""
-"Expected status 200 when requesting your identity, instead got status %d (%s)"
-msgstr ""
-"Kimliyinizi sorğulayarkən 200 statusu gözlənilirdi, lakin %d (%s) statusu "
-"alındı"
+msgid "Expected status 200 when requesting your identity, instead got status %d (%s)"
+msgstr "Kimliyinizi sorğulayarkən 200 statusu gözlənilirdi, lakin %d (%s) statusu alındı"
 
 #. TODO: more specific
-#: src/goabackend/goagoogleprovider.c:231
-#: src/goabackend/goagoogleprovider.c:242
-#: src/goabackend/goamsgraphprovider.c:204
-#: src/goabackend/goamsgraphprovider.c:215
-#: src/goabackend/goamsgraphprovider.c:246
-#: src/goabackend/goaoauth2provider.c:701
-#: src/goabackend/goaoauth2provider.c:780
-#: src/goabackend/goaoauth2provider.c:810
-#: src/goabackend/goaoauth2provider.c:821
-#: src/goabackend/goaoauth2provider.c:963
-#: src/goabackend/goaowncloudprovider.c:338
-#: src/goabackend/goaowncloudprovider.c:538
-#: src/goabackend/goaowncloudprovider.c:548
-#: src/goabackend/goaowncloudprovider.c:568 src/goabackend/goautils.c:136
+#: src/goabackend/goagoogleprovider.c:231 src/goabackend/goagoogleprovider.c:242 src/goabackend/goamsgraphprovider.c:204 src/goabackend/goamsgraphprovider.c:215 src/goabackend/goamsgraphprovider.c:246 src/goabackend/goaoauth2provider.c:701 src/goabackend/goaoauth2provider.c:780 src/goabackend/goaoauth2provider.c:810 src/goabackend/goaoauth2provider.c:821 src/goabackend/goaoauth2provider.c:963 src/goabackend/goaowncloudprovider.c:338 src/goabackend/goaowncloudprovider.c:538 src/goabackend/goaowncloudprovider.c:548 src/goabackend/goaowncloudprovider.c:568 src/goabackend/goautils.c:136
 #, c-format
 msgid "Could not parse response"
 msgstr "Cavabı təhlil etmək mümkün olmadı"
 
 #. TODO: more specific
-#: src/goabackend/goaimapauthlogin.c:84 src/goabackend/goaoauth2provider.c:1346
-#: src/goabackend/goasmtpauth.c:149
+#: src/goabackend/goaimapauthlogin.c:84 src/goabackend/goaoauth2provider.c:1346 src/goabackend/goasmtpauth.c:149
 #, c-format
 msgid "Service not available"
 msgstr "Xidmət əlçatan deyil"
@@ -244,29 +198,22 @@ msgstr "IMAP və SMTP"
 #. * second %s is the IMAP
 #. * username (eg., rishi), and the (%s, %d)
 #. * is the error domain and code.
-#. 
 #. Translators: the first %s is a field name. The
 #. * second %s is the SMTP
 #. * username (eg., rishi), and the (%s, %d)
 #. * is the error domain and code.
-#. 
-#: src/goabackend/goaimapsmtpprovider.c:320
-#: src/goabackend/goaimapsmtpprovider.c:369
+#: src/goabackend/goaimapsmtpprovider.c:320 src/goabackend/goaimapsmtpprovider.c:369
 #, c-format
 msgid "Invalid %s with username “%s” (%s, %d): "
 msgstr "\"%s\" sahəsi \"%s\" istifadəçi adı üçün yanlışdır (%s, %d): "
 
-#: src/goabackend/goaimapsmtpprovider.c:571
-#: src/goabackend/goaimapsmtpprovider.c:594
-#: src/goabackend/goaimapsmtpprovider.c:729
-#: src/goabackend/goaimapsmtpprovider.c:770
-#: src/goabackend/goaimapsmtpprovider.c:814
+#: src/goabackend/goaimapsmtpprovider.c:571 src/goabackend/goaimapsmtpprovider.c:594 src/goabackend/goaimapsmtpprovider.c:729 src/goabackend/goaimapsmtpprovider.c:770 src/goabackend/goaimapsmtpprovider.c:814
 msgid "Auto-detected"
 msgstr "Avtomatik təyinetmə"
 
 #: src/goabackend/goaimapsmtpprovider.c:623
 msgid "Unable to auto-detect IMAP and SMTP settings"
-msgstr "IMAP və SMTP ayarları avtomatik təyin edilə bilmir"
+msgstr "IMAP və SMTP tənzimləmələri avtomatik təyin edilə bilmir"
 
 #: src/goabackend/goaimapsmtpprovider.c:694
 msgid "STARTTLS after connecting"
@@ -277,8 +224,7 @@ msgstr "Qoşulduqdan sonra STARTTLS"
 msgid "SSL on a dedicated port"
 msgstr "Ayrılmış portda SSL"
 
-#: src/goabackend/goaimapsmtpprovider.c:700
-#: src/goabackend/goaimapsmtpprovider.c:1454
+#: src/goabackend/goaimapsmtpprovider.c:700 src/goabackend/goaimapsmtpprovider.c:1454
 msgid "Email"
 msgstr "E-poçt"
 
@@ -291,24 +237,19 @@ msgid "_Name"
 msgstr "_Ad"
 
 #: src/goabackend/goaimapsmtpprovider.c:708
-msgid ""
-"IMAP and SMTP details will be auto-detected from your service provider when "
-"possible"
-msgstr ""
-"Mümkün olduqda, IMAP və SMTP təfərrüatları xidmət təminatçınızdan avtomatik "
-"aşkar ediləcək"
+msgid "IMAP and SMTP details will be auto-detected from your service provider when possible"
+msgstr "Mümkün olduqda, IMAP və SMTP təfərrüatları xidmət təminatçınızdan avtomatik aşkar ediləcək"
 
 #. IMAP
 #: src/goabackend/goaimapsmtpprovider.c:747
 msgid "IMAP Settings"
-msgstr "IMAP ayarları"
+msgstr "IMAP tənzimləmələri"
 
 #: src/goabackend/goaimapsmtpprovider.c:748
 msgid "IMAP _Server"
 msgstr "IMAP _Serveri"
 
-#: src/goabackend/goaimapsmtpprovider.c:759
-#: src/goabackend/goaimapsmtpprovider.c:803
+#: src/goabackend/goaimapsmtpprovider.c:759 src/goabackend/goaimapsmtpprovider.c:803
 msgid "Encryption"
 msgstr "Şifrələmə"
 
@@ -319,7 +260,7 @@ msgstr "Nümunə server: imap.example.com"
 #. SMTP
 #: src/goabackend/goaimapsmtpprovider.c:791
 msgid "SMTP Settings"
-msgstr "SMTP ayarları"
+msgstr "SMTP tənzimləmələri"
 
 #: src/goabackend/goaimapsmtpprovider.c:792
 msgid "SMTP _Server"
@@ -361,16 +302,14 @@ msgstr "Hesab üçün bilet sistemi söndürülüb"
 #: src/goabackend/goakerberosprovider.c:1272
 #, c-format
 msgid "Could not find saved credentials for principal “%s” in keyring"
-msgstr ""
-"Açar zəncirində \"%s\" subyekti üçün saxlanılmış kimlik məlumatları tapılmadı"
+msgstr "Açar zəncirində \"%s\" subyekti üçün saxlanılmış kimlik məlumatları tapılmadı"
 
 #: src/goabackend/goakerberosprovider.c:1288
 #, c-format
 msgid "Did not find password for principal “%s” in credentials"
 msgstr "Kimlik məlumatlarında \"%s\" əsas kimliyi üçün şifrə tapılmadı"
 
-#: src/goabackend/goakerberosprovider.c:1478
-#: src/goaidentity/goaidentityservice.c:1115
+#: src/goabackend/goakerberosprovider.c:1478 src/goaidentity/goaidentityservice.c:1115
 msgid "Log In to Realm"
 msgstr "Şəbəkə domeninin sisteminə daxil ol"
 
@@ -402,10 +341,8 @@ msgstr "Microsoft 365"
 
 #. provider name
 #: src/goabackend/goamsgraphprovider.c:488
-msgid ""
-"Connect to Microsoft 365 to access email, calendars, contacts and files"
-msgstr ""
-"E-poçt, təqvim, əlaqələr, və fayllara çıxış üçün Microsoft 365-ə qoşulun"
+msgid "Connect to Microsoft 365 to access email, calendars, contacts and files"
+msgstr "E-poçt, təqvim, əlaqələr, və fayllara çıxış üçün Microsoft 365-ə qoşulun"
 
 #: src/goabackend/goamsgraphprovider.c:492
 msgid "Use Organization Account"
@@ -413,8 +350,7 @@ msgstr "Təşkilat hesabından istifadə et"
 
 #: src/goabackend/goamsgraphprovider.c:493
 msgid "Connect using details from an organization or developer account"
-msgstr ""
-"Təşkilat və ya tərtibatçı hesabının təfərrüatlarından istifadə edərək qoşulun"
+msgstr "Təşkilat və ya tərtibatçı hesabının təfərrüatlarından istifadə edərək qoşulun"
 
 #. Translators: See https://learn.microsoft.com/globalization/reference/microsoft-terminology
 #: src/goabackend/goamsgraphprovider.c:500
@@ -436,11 +372,8 @@ msgstr "Nümunə ID: 00000000-0000-0000-0000-000000000000"
 
 #: src/goabackend/goaoauth2provider.c:754
 #, c-format
-msgid ""
-"Expected status 200 when requesting access token, instead got status %d (%s)"
-msgstr ""
-"Giriş tokeni sorğulanarkən 200 statusu gözlənilirdi, lakin %d (%s) statusu "
-"alındı"
+msgid "Expected status 200 when requesting access token, instead got status %d (%s)"
+msgstr "Giriş tokeni sorğulanarkən 200 statusu gözlənilirdi, lakin %d (%s) statusu alındı"
 
 #: src/goabackend/goaoauth2provider.c:907
 msgid "Authorization response: "
@@ -457,16 +390,13 @@ msgstr "Kimliyin alınmasında xəta: "
 #: src/goabackend/goaoauth2provider.c:1101
 #, c-format
 msgid "Sign in to %s with your browser"
-msgstr "%s hesabına brauzerinizdən daxil olun"
+msgstr "%s hesabına səyyahınızdan daxil olun"
 
-#: src/goabackend/goaoauth2provider.c:1614
-#: src/goabackend/goaoauth2provider.c:1786
-#: src/goabackend/goaowncloudprovider.c:824
+#: src/goabackend/goaoauth2provider.c:1614 src/goabackend/goaoauth2provider.c:1786 src/goabackend/goaowncloudprovider.c:824
 msgid "Copied to clipboard"
-msgstr "Mübadilə buferinə köçürüldü"
+msgstr "Mübadilə buferinə kopyalandı"
 
-#: src/goabackend/goaoauth2provider.c:1737
-#: src/goabackend/goaowncloudprovider.c:1139
+#: src/goabackend/goaoauth2provider.c:1737 src/goabackend/goaowncloudprovider.c:1139
 #, c-format
 msgid "Was asked to log in as %s, but logged in as %s"
 msgstr "%s olaraq daxil olmaq xahiş edildi, lakin %s olaraq daxil olundu"
@@ -481,8 +411,7 @@ msgstr "Giriş məlumatlarında \"access_token\" yoxdur"
 msgid "Failed to refresh access token (%s, %d): "
 msgstr "Giriş tokeni yenilənə bilmədi (%s, %d): "
 
-#: src/goabackend/goaowncloudprovider.c:65
-#: src/goabackend/goaowncloudprovider.c:849
+#: src/goabackend/goaowncloudprovider.c:65 src/goabackend/goaowncloudprovider.c:849
 msgid "Nextcloud"
 msgstr "Nextcloud"
 
@@ -494,13 +423,11 @@ msgstr "Dəstəklənmir"
 msgid "Add a Nextcloud account by providing your server address"
 msgstr "Server ünvanınızı daxil edərək Nextcloud hesabı əlavə edin"
 
-#: src/goabackend/goaowncloudprovider.c:853
-#: src/goabackend/goawebdavprovider.c:403
+#: src/goabackend/goaowncloudprovider.c:853 src/goabackend/goawebdavprovider.c:403
 msgid "_Server Address"
 msgstr "_Server ünvanı"
 
-#: src/goabackend/goaowncloudprovider.c:854
-#: src/goabackend/goawebdavprovider.c:404
+#: src/goabackend/goaowncloudprovider.c:854 src/goabackend/goawebdavprovider.c:404
 msgid "Examples: example.com, 192.168.0.82"
 msgstr "Nümunələr: example.com, 192.168.0.82"
 
@@ -568,7 +495,6 @@ msgstr "%s növü üçün ensure_credentials_sync tətbiq edilməyib"
 #. Translators: this is the title of the "Add Account" and "Refresh
 #. * Account" dialogs. The %s is the name of the provider. eg.,
 #. * 'Google'.
-#. 
 #: src/goabackend/goaproviderdialog.c:183
 #, c-format
 msgid "%s Account"
@@ -579,16 +505,12 @@ msgid "Remove this Account?"
 msgstr "Bu hesab yığışdırılsın?"
 
 #: src/goabackend/goaproviderdialog.c:628
-msgid ""
-"If you remove this Online Account you will have to connect to it again to "
-"use it with apps and services."
-msgstr ""
-"Bu onlayn hesabı yığışdırsanız, proqramlar və xidmətlərlə istifadə etmək "
-"üçün ona yenidən qoşulmalı olacaqsınız."
+msgid "If you remove this Online Account you will have to connect to it again to use it with apps and services."
+msgstr "Bu onlayn hesabı yığışdırsanız, proqramlar və xidmətlərlə istifadə etmək üçün ona yenidən qoşulmalı olacaqsınız."
 
 #: src/goabackend/goaproviderdialog.c:630
 msgid "_Cancel"
-msgstr "_İmtina"
+msgstr "İ_mtina et"
 
 #: src/goabackend/goaproviderdialog.c:631
 msgid "_Remove"
@@ -686,9 +608,7 @@ msgid "The signing certificate authority is not known."
 msgstr "İmzalayan sertifikat mərkəzi məlum deyil."
 
 #: src/goabackend/goautils.c:843
-msgid ""
-"The certificate does not match the expected identity of the site that it was "
-"retrieved from."
+msgid "The certificate does not match the expected identity of the site that it was retrieved from."
 msgstr "Sertifikat alındığı saytın gözlənilən kimliyinə uyğun gəlmir."
 
 #: src/goabackend/goautils.c:848
@@ -722,12 +642,8 @@ msgid "Calendar, Contacts and Files"
 msgstr "Təqvim, əlaqələr və fayllar"
 
 #: src/goabackend/goawebdavprovider.c:400
-msgid ""
-"Add a calendar, contacts and files account by entering your WebDAV server "
-"and account details"
-msgstr ""
-"WebDAV serverinizi və hesab təfərrüatlarınızı daxil edərək təqvim, əlaqələr "
-"və fayllar hesabı əlavə edin"
+msgid "Add a calendar, contacts and files account by entering your WebDAV server and account details"
+msgstr "WebDAV serverinizi və hesab təfərrüatlarınızı daxil edərək təqvim, əlaqələr və fayllar hesabı əlavə edin"
 
 #: src/goabackend/goawebdavprovider.c:414
 msgid "Server Addresses (Optional)"
@@ -758,13 +674,9 @@ msgstr "%s obyekt yolu üçün GoaObject almaq mümkün olmadı"
 #: src/goaidentity/goaidentityservice.c:1120
 #, c-format
 msgid "The network realm %s needs some information to sign you in."
-msgstr ""
-"%s şəbəkə domeninizin sistemə daxil olmağınız üçün bəzi məlumatlara ehtiyacı "
-"var."
+msgstr "%s şəbəkə domeninizin sistemə daxil olmağınız üçün bəzi məlumatlara ehtiyacı var."
 
-#: src/goaidentity/goakerberosidentity.c:294
-#: src/goaidentity/goakerberosidentity.c:302
-#: src/goaidentity/goakerberosidentity.c:696
+#: src/goaidentity/goakerberosidentity.c:294 src/goaidentity/goakerberosidentity.c:302 src/goaidentity/goakerberosidentity.c:696
 msgid "Could not find identity in credential cache: "
 msgstr "Kimlik məlumatı keşində kimlik tapılmadı: "
 
@@ -778,9 +690,7 @@ msgstr "Keşdəki kimlik məlumatlarını nəzərdən keçirmək mümkün olmad�
 
 #: src/goaidentity/goakerberosidentity.c:764
 msgid "Could not finish up sifting through identity credentials in cache: "
-msgstr ""
-"Keşdəki kimlik məlumatlarının nəzərdən keçirilməsini yekunlaşdırmaq mümkün "
-"olmadı: "
+msgstr "Keşdəki kimlik məlumatlarının nəzərdən keçirilməsini yekunlaşdırmaq mümkün olmadı: "
 
 #: src/goaidentity/goakerberosidentity.c:1407
 #, c-format
@@ -806,14 +716,12 @@ msgstr "Daxil olunmayıb"
 
 #: src/goaidentity/goakerberosidentity.c:1838
 msgid "Could not get the default principal: "
-msgstr "Varsayılan əsas kimliyi almaq mümkün olmadı: "
+msgstr "Standart əsas kimliyi almaq mümkün olmadı: "
 
 #: src/goaidentity/goakerberosidentity.c:1851
 #, c-format
 msgid "Could not get renewed credentials from the KDC for identity %s: "
-msgstr ""
-"KDC-dən \"%s\" kimliyi üçün yenilənmiş kimlik məlumatlarını almaq mümkün "
-"olmadı: "
+msgstr "KDC-dən \"%s\" kimliyi üçün yenilənmiş kimlik məlumatlarını almaq mümkün olmadı: "
 
 #: src/goaidentity/goakerberosidentity.c:1899
 msgid "Could not erase identity: "
