@@ -4,107 +4,116 @@
 #
 # SPDX-FileCopyrightText: 2011, 2012, 2024 Rūdofls Mazurs <rudolfs.mazurs@gmail.com>
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-online-accounts/iss"
-"ues\n"
-"POT-Creation-Date: 2024-09-15 02:13+0000\n"
-"PO-Revision-Date: 2024-10-01 21:49+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-online-accounts/"
+"issues\n"
+"POT-Creation-Date: 2026-03-17 08:10+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.08.5\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.online-accounts.gschema.xml:6
-msgid "List of providers that are allowed to be loaded"
-msgstr "Saraksts ar pakalpojumu sniedzējiem, kurus drīkst ielādēt"
+#: data/org.gnome.goa-daemon.desktop.in:3 src/daemon/goadaemon.c:1658
+msgid "Online Accounts"
+msgstr "Tiešsaistes konti"
 
-#: data/org.gnome.online-accounts.gschema.xml:7
-#, fuzzy
-#| msgid ""
-#| "A list of strings representing the providers that are allowed to be "
-#| "loaded (default: 'all'). This is only evaluated on startup."
-msgid ""
-"A list of strings representing the providers that are allowed to be loaded "
-"(default: 'all'). This is only evaluated on startup. Deprecated: use goa."
-"conf in the system config directory instead, with a key [providers] "
-"enable=all instead. The key is comma-separated list of the provider names."
-msgstr ""
-"Saraksts ar virknēm, kas reprezentē pakalpojumu sniedzējus, kurus drīkst "
-"ielādēt (noklusējuma — “all”). Tie tiek pārbaudīti tikai ielādējot."
+#: data/org.gnome.goa-daemon.desktop.in:4
+msgid "Notifications shown by Online Accounts daemon"
+msgstr "Tiešsaistes kontu dēmona rādītie paziņojumi"
 
 #. TODO: more specific
-#: src/daemon/goadaemon.c:1160 src/daemon/goadaemon.c:1480
+#: src/daemon/goadaemon.c:1168 src/daemon/goadaemon.c:1489
 #, c-format
 msgid "Failed to find a provider for: %s"
-msgstr "Neizdevās atrast %s piegādātāju"
+msgstr "Neizdevās atrast pakalpojuma sniedzēju: %s"
 
-#: src/daemon/goadaemon.c:1423
+#: src/daemon/goadaemon.c:1432
 msgid "IsLocked property is set for account"
 msgstr "Kontam ir iestatīta IsLocked īpašība"
 
 #. TODO: more specific
-#: src/daemon/goadaemon.c:1468
+#: src/daemon/goadaemon.c:1477
 msgid "ProviderType property is not set for account"
 msgstr "Kontam nav iestatīta ProviderType īpašība"
 
-#: src/daemon/goadaemon.c:1630
+#: src/daemon/goadaemon.c:1640
 #, c-format
-#| msgid "Failed to find “%s” element"
 msgid "Failed to sign in to “%s”"
-msgstr "Neizdevās ierakstīties “%s”"
+msgstr "Neizdevās pierakstīties „%s”"
 
-#: src/daemon/goadaemon.c:1635
+#: src/daemon/goadaemon.c:1645
 msgid "Failed to sign in to multiple accounts"
-msgstr "Neizdevās ierakstīties vairākos kontos"
+msgstr "Neizdevās pierakstīties vairākos kontos"
 
-#: src/daemon/goadaemon.c:1644
-#| msgid "%s Account"
-msgid "Online Accounts"
-msgstr "Tiešsaistes konti"
-
-#: src/daemon/goadaemon.c:1647
-#| msgid "Account is disabled"
+#: src/daemon/goadaemon.c:1661
 msgid "Account Action Required"
 msgstr "Nepieciešama konta darbība"
 
+#: src/goabackend/goaauthflowbutton.c:148
+#: src/goabackend/goaproviderdialog.c:840
+msgid "_Sign In…"
+msgstr "Pierakstīt_ies…"
+
+#: src/goabackend/goaauthflowbutton.c:162
+msgid "_Copy Link"
+msgstr "_Kopēt saiti"
+
+#: src/goabackend/goaauthflowbutton.c:173
+msgid "Copy the authorization URL to continue with a specific web browser."
+msgstr "Kopējiet autorizācijas URL, lai turpinātu konkrētā tīmekļa pārlūkā."
+
+#: src/goabackend/goadavclient.c:778 src/goabackend/goakerberosprovider.c:318
+#: src/goabackend/goaprovider.c:1078
+#, c-format
+msgid "Unknown error"
+msgstr "Nezināma kļūda"
+
 #. TODO: more specific
-#: src/goabackend/goadavclient.c:1187 src/goabackend/goaimapauthlogin.c:104
-#: src/goabackend/goasmtpauth.c:102 src/goabackend/goautils.c:799
+#: src/goabackend/goadavclient.c:1310 src/goabackend/goaimapauthlogin.c:104
+#: src/goabackend/goakerberosprovider.c:290
+#: src/goabackend/goakerberosprovider.c:312 src/goabackend/goasmtpauth.c:102
+#: src/goabackend/goasmtpauth.c:473 src/goabackend/goautils.c:808
+#, c-format
 msgid "Authentication failed"
 msgstr "Neizdevās autentificēties"
 
-#: src/goabackend/goadavclient.c:1194
+#: src/goabackend/goadavclient.c:1317
 msgid "Cannot find WebDAV endpoint"
 msgstr "Nevar atrast WebDAV beigu punktu"
 
-#: src/goabackend/goadavclient.c:1295 src/goabackend/goawebdavprovider.c:648
+#: src/goabackend/goadavclient.c:1430 src/goabackend/goaoauth2provider.c:888
+#: src/goabackend/goaowncloudprovider.c:622
+#: src/goabackend/goawebdavprovider.c:648
 #, c-format
 msgid "Invalid URI: %s"
-msgstr "Nederīgs URI — “%s”"
+msgstr "Nederīgs URI — „%s”"
 
 #. TODO: more specific
-#: src/goabackend/goaewsclient.c:276
+#: src/goabackend/goaewsclient.c:278
+#, c-format
 msgid "Failed to parse autodiscover response XML"
-msgstr "Neizdevās saprast automātiskās atklāšanas atbildes XML"
+msgstr "Neizdevās parsēt automātiskās atklāšanas atbildes XML"
 
 #. TODO: more specific
 #. Translators: the parameter is an XML element name.
-#: src/goabackend/goaewsclient.c:287 src/goabackend/goaewsclient.c:302
-#: src/goabackend/goaewsclient.c:317
+#: src/goabackend/goaewsclient.c:289 src/goabackend/goaewsclient.c:304
+#: src/goabackend/goaewsclient.c:319
 #, c-format
 msgid "Failed to find “%s” element"
-msgstr "Neizdevās atrast “%s” elementu"
+msgstr "Neizdevās atrast „%s” elementu"
 
 #. TODO: more specific
-#: src/goabackend/goaewsclient.c:338
-#| msgid "Failed to find ASUrl and OABUrl in autodiscover response"
+#: src/goabackend/goaewsclient.c:340
+#, c-format
 msgid "Failed to find ASUrl in autodiscover response"
 msgstr "Neizdevās atrast ASUrl automātiskās atklāšanas atbildē"
 
@@ -115,12 +124,11 @@ msgstr "Microsoft Exchange"
 #. Translators: the first %s is the username
 #. * (eg., debarshi.ray@gmail.com or rishi), and the
 #. * (%s, %d) is the error domain and code.
-#.
 #: src/goabackend/goaexchangeprovider.c:258
 #: src/goabackend/goawebdavprovider.c:304
 #, c-format
 msgid "Invalid password with username “%s” (%s, %d): "
-msgstr "Nederīga parole lietotājam “%s” (%s, %d): "
+msgstr "Nederīga parole lietotājam „%s” (%s, %d): "
 
 #. provider name
 #: src/goabackend/goaexchangeprovider.c:389
@@ -132,15 +140,15 @@ msgstr ""
 "kalendāriem, kontaktiem un datnēm"
 
 #: src/goabackend/goaexchangeprovider.c:392
-#: src/goabackend/goaimapsmtpprovider.c:696
+#: src/goabackend/goaimapsmtpprovider.c:706
 msgid "_Email"
 msgstr "_E-pasts"
 
 #: src/goabackend/goaexchangeprovider.c:393
 #: src/goabackend/goafedoraprovider.c:171
-#: src/goabackend/goaimapsmtpprovider.c:697
-#: src/goabackend/goaimapsmtpprovider.c:740
-#: src/goabackend/goaimapsmtpprovider.c:784
+#: src/goabackend/goaimapsmtpprovider.c:707
+#: src/goabackend/goaimapsmtpprovider.c:750
+#: src/goabackend/goaimapsmtpprovider.c:794
 #: src/goabackend/goawebdavprovider.c:408
 msgid "_Password"
 msgstr "_Parole"
@@ -159,8 +167,8 @@ msgstr "Konta informācija"
 
 #: src/goabackend/goaexchangeprovider.c:406
 #: src/goabackend/goafedoraprovider.c:170
-#: src/goabackend/goaimapsmtpprovider.c:739
-#: src/goabackend/goaimapsmtpprovider.c:783
+#: src/goabackend/goaimapsmtpprovider.c:749
+#: src/goabackend/goaimapsmtpprovider.c:793
 #: src/goabackend/goawebdavprovider.c:407
 msgid "User_name"
 msgstr "_Lietotājvārds"
@@ -178,52 +186,56 @@ msgid "Fedora"
 msgstr "Fedora"
 
 #: src/goabackend/goafedoraprovider.c:167
-#: src/goabackend/goakerberosprovider.c:598
+#: src/goabackend/goakerberosprovider.c:557
 msgid "Access restricted web and network resources for your organization"
 msgstr "Piekļūt ierobežotiem jūsu organizācijas tīmekļa un tīkla resursiem"
 
-#: src/goabackend/goafedoraprovider.c:338
+#: src/goabackend/goafedoraprovider.c:337
 #, c-format
 msgid "Failed to get principal from user name “%s”"
-msgstr "Neizdevās saņemt principāli no lietotāja “%s”"
+msgstr "Neizdevās iegūt principālu no lietotājvārda „%s”"
 
 #: src/goabackend/goagoogleprovider.c:57
 msgid "Google"
 msgstr "Google"
 
-#: src/goabackend/goagoogleprovider.c:213
-#: src/goabackend/goamsgraphprovider.c:184
-#: src/goabackend/goawindowsliveprovider.c:165
+#: src/goabackend/goagoogleprovider.c:212
+#: src/goabackend/goamsgraphprovider.c:185
 #, c-format
 msgid ""
 "Expected status 200 when requesting your identity, instead got status %d (%s)"
 msgstr ""
-"Kad pieprasīja jūsu, tika gaidīts statuss 200, tā vietā saņēma statusu %d "
+"Pieprasot jūsu identitāti, tika gaidīts statuss 200, bet saņemts statuss %d "
 "(%s)"
 
 #. TODO: more specific
-#: src/goabackend/goagoogleprovider.c:232
-#: src/goabackend/goagoogleprovider.c:243
-#: src/goabackend/goamsgraphprovider.c:203
-#: src/goabackend/goamsgraphprovider.c:214
-#: src/goabackend/goamsgraphprovider.c:227
-#: src/goabackend/goamsgraphprovider.c:252
-#: src/goabackend/goaoauth2provider.c:677
-#: src/goabackend/goaoauth2provider.c:707
-#: src/goabackend/goaoauth2provider.c:718 src/goabackend/goautils.c:133
-#: src/goabackend/goawindowsliveprovider.c:184
-#: src/goabackend/goawindowsliveprovider.c:195
-#: src/goabackend/goawindowsliveprovider.c:204
-#: src/goabackend/goawindowsliveprovider.c:217
+#: src/goabackend/goagoogleprovider.c:231
+#: src/goabackend/goagoogleprovider.c:242
+#: src/goabackend/goamsgraphprovider.c:204
+#: src/goabackend/goamsgraphprovider.c:215
+#: src/goabackend/goamsgraphprovider.c:246
+#: src/goabackend/goaoauth2provider.c:701
+#: src/goabackend/goaoauth2provider.c:780
+#: src/goabackend/goaoauth2provider.c:810
+#: src/goabackend/goaoauth2provider.c:821
+#: src/goabackend/goaoauth2provider.c:963
+#: src/goabackend/goaowncloudprovider.c:338
+#: src/goabackend/goaowncloudprovider.c:538
+#: src/goabackend/goaowncloudprovider.c:548
+#: src/goabackend/goaowncloudprovider.c:568 src/goabackend/goautils.c:136
+#, c-format
 msgid "Could not parse response"
 msgstr "Neizdevās parsēt atbildi"
 
 #. TODO: more specific
-#: src/goabackend/goaimapauthlogin.c:84 src/goabackend/goasmtpauth.c:149
+#: src/goabackend/goaimapauthlogin.c:84 src/goabackend/goaoauth2provider.c:1346
+#: src/goabackend/goasmtpauth.c:149
+#, c-format
 msgid "Service not available"
-msgstr "Serviss nav pieejams"
+msgstr "Pakalpojums nav pieejams"
 
-#: src/goabackend/goaimapauthlogin.c:166 src/goabackend/goasmtpauth.c:600
+#: src/goabackend/goaimapauthlogin.c:157 src/goabackend/goasmtpauth.c:616
+#, c-format
 msgid "Server does not support STARTTLS"
 msgstr "Serveris neatbalsta STARTTLS"
 
@@ -235,59 +247,51 @@ msgstr "IMAP un SMTP"
 #. * second %s is the IMAP
 #. * username (eg., rishi), and the (%s, %d)
 #. * is the error domain and code.
-#.
 #. Translators: the first %s is a field name. The
 #. * second %s is the SMTP
 #. * username (eg., rishi), and the (%s, %d)
 #. * is the error domain and code.
-#.
 #: src/goabackend/goaimapsmtpprovider.c:320
 #: src/goabackend/goaimapsmtpprovider.c:369
 #, c-format
 msgid "Invalid %s with username “%s” (%s, %d): "
-msgstr "Nederīgs %s lietotājam “%s” (%s, %d): "
+msgstr "Nederīgs %s lietotājam „%s” (%s, %d): "
 
-#: src/goabackend/goaimapsmtpprovider.c:562
-#: src/goabackend/goaimapsmtpprovider.c:583
-#: src/goabackend/goaimapsmtpprovider.c:719
-#: src/goabackend/goaimapsmtpprovider.c:760
-#: src/goabackend/goaimapsmtpprovider.c:804
+#: src/goabackend/goaimapsmtpprovider.c:571
+#: src/goabackend/goaimapsmtpprovider.c:594
+#: src/goabackend/goaimapsmtpprovider.c:729
+#: src/goabackend/goaimapsmtpprovider.c:770
+#: src/goabackend/goaimapsmtpprovider.c:814
 msgid "Auto-detected"
-msgstr "Automātiski atklāt"
+msgstr "Automātiski noteikts"
 
-#: src/goabackend/goaimapsmtpprovider.c:612
+#: src/goabackend/goaimapsmtpprovider.c:623
 msgid "Unable to auto-detect IMAP and SMTP settings"
-msgstr "Neizdevās automātiski atklāt IMAP un SMTP iestatījumus"
+msgstr "Neizdevās automātiski noteikt IMAP un SMTP iestatījumus"
 
-#. Keep in sync with GoaTlsType
-#: src/goabackend/goaimapsmtpprovider.c:683
-msgid "None"
-msgstr "Nav"
-
-#. GOA_TLS_TYPE_NONE
-#: src/goabackend/goaimapsmtpprovider.c:684
+#: src/goabackend/goaimapsmtpprovider.c:694
 msgid "STARTTLS after connecting"
 msgstr "STARTTLS pēc savienošanās"
 
 #. GOA_TLS_TYPE_STARTTLS
-#: src/goabackend/goaimapsmtpprovider.c:685
+#: src/goabackend/goaimapsmtpprovider.c:695
 msgid "SSL on a dedicated port"
-msgstr "SSL uz atsevišķa porta"
+msgstr "SSL atsevišķā portā"
 
-#: src/goabackend/goaimapsmtpprovider.c:690
-#: src/goabackend/goaimapsmtpprovider.c:1424
+#: src/goabackend/goaimapsmtpprovider.c:700
+#: src/goabackend/goaimapsmtpprovider.c:1454
 msgid "Email"
 msgstr "E-pasts"
 
-#: src/goabackend/goaimapsmtpprovider.c:691
+#: src/goabackend/goaimapsmtpprovider.c:701
 msgid "Connect to an email account"
 msgstr "Savienoties ar e-pasta kontu"
 
-#: src/goabackend/goaimapsmtpprovider.c:695
+#: src/goabackend/goaimapsmtpprovider.c:705
 msgid "_Name"
 msgstr "_Nosaukums"
 
-#: src/goabackend/goaimapsmtpprovider.c:698
+#: src/goabackend/goaimapsmtpprovider.c:708
 msgid ""
 "IMAP and SMTP details will be auto-detected from your service provider when "
 "possible"
@@ -296,262 +300,269 @@ msgstr ""
 "pakalpojuma sniedzēja"
 
 #. IMAP
-#: src/goabackend/goaimapsmtpprovider.c:737
+#: src/goabackend/goaimapsmtpprovider.c:747
 msgid "IMAP Settings"
 msgstr "IMAP iestatījumi"
 
-#: src/goabackend/goaimapsmtpprovider.c:738
+#: src/goabackend/goaimapsmtpprovider.c:748
 msgid "IMAP _Server"
 msgstr "IMAP _serveris"
 
-#: src/goabackend/goaimapsmtpprovider.c:749
-#: src/goabackend/goaimapsmtpprovider.c:793
+#: src/goabackend/goaimapsmtpprovider.c:759
+#: src/goabackend/goaimapsmtpprovider.c:803
 msgid "Encryption"
 msgstr "Šifrēšana"
 
-#: src/goabackend/goaimapsmtpprovider.c:774
+#: src/goabackend/goaimapsmtpprovider.c:784
 msgid "Example server: imap.example.com"
 msgstr "Servera piemērs — imap.example.com"
 
 #. SMTP
-#: src/goabackend/goaimapsmtpprovider.c:781
+#: src/goabackend/goaimapsmtpprovider.c:791
 msgid "SMTP Settings"
 msgstr "SMTP iestatījumi"
 
-#: src/goabackend/goaimapsmtpprovider.c:782
+#: src/goabackend/goaimapsmtpprovider.c:792
 msgid "SMTP _Server"
 msgstr "SMTP _serveris"
 
-#: src/goabackend/goaimapsmtpprovider.c:818
+#: src/goabackend/goaimapsmtpprovider.c:828
 msgid "Example server: smtp.example.com"
 msgstr "Servera piemērs — smtp.example.com"
 
-#: src/goabackend/goaimapsmtpprovider.c:1415
+#: src/goabackend/goaimapsmtpprovider.c:1445
 msgid "Name"
 msgstr "Vārds"
 
-#: src/goabackend/goaimapsmtpprovider.c:1441
+#: src/goabackend/goaimapsmtpprovider.c:1471
 msgid "IMAP"
 msgstr "IMAP"
 
-#: src/goabackend/goaimapsmtpprovider.c:1459
+#: src/goabackend/goaimapsmtpprovider.c:1491
 msgid "SMTP"
 msgstr "SMTP"
 
-#: src/goabackend/goakerberosprovider.c:80
+#: src/goabackend/goakerberosprovider.c:81
 msgid "Kerberos"
 msgstr "Kerberos"
 
-#: src/goabackend/goakerberosprovider.c:425
-msgid "Operation was cancelled"
-msgstr "Darbība tika atcelta"
-
-#: src/goabackend/goakerberosprovider.c:469
-#: src/goaidentity/goaidentityservice.c:1114
-msgid "Log In to Realm"
-msgstr "Ierakstīties nogabalā"
-
-#: src/goabackend/goakerberosprovider.c:470
-msgid "Please enter your password below."
-msgstr "Lūdzu, ievadiet savu paroli zemāk."
-
-#: src/goabackend/goakerberosprovider.c:471
-msgid "Remember this password"
-msgstr "Atcerēties šo paroli"
-
-#: src/goabackend/goakerberosprovider.c:601
+#: src/goabackend/goakerberosprovider.c:560
 msgid "_Principal"
 msgstr "_Identitāte"
 
-#: src/goabackend/goakerberosprovider.c:602
+#: src/goabackend/goakerberosprovider.c:561
 msgid "Example principal: user@EXAMPLE.COM"
 msgstr "Identitātes piemērs — user@EXAMPLE.COM"
 
-#: src/goabackend/goakerberosprovider.c:1293
+#: src/goabackend/goakerberosprovider.c:1249
+#, c-format
 msgid "Ticketing is disabled for account"
-msgstr "Kontam ir izslēgta biļetēšana"
+msgstr "Kontam ir atspējota biļešu izsniegšana"
 
-#: src/goabackend/goakerberosprovider.c:1320
+#: src/goabackend/goakerberosprovider.c:1272
 #, c-format
 msgid "Could not find saved credentials for principal “%s” in keyring"
-msgstr "Atslēgu saišķī netika atrasti akreditācijas dati identitātei “%s”"
+msgstr "Atslēgu saišķī netika atrasti akreditācijas dati identitātei „%s”"
 
-#: src/goabackend/goakerberosprovider.c:1335
+#: src/goabackend/goakerberosprovider.c:1288
 #, c-format
 msgid "Did not find password for principal “%s” in credentials"
-msgstr "Akreditācijas datos neatrada paroli identitātei “%s”"
+msgstr "Akreditācijas datos neatrada paroli identitātei „%s”"
 
-#: src/goabackend/goakerberosprovider.c:1517
+#: src/goabackend/goakerberosprovider.c:1478
+#: src/goaidentity/goaidentityservice.c:1115
+msgid "Log In to Realm"
+msgstr "Pierakstīties sfērā"
+
+#: src/goabackend/goakerberosprovider.c:1479
+msgid "Please enter your password below."
+msgstr "Lūdzu, ievadiet savu paroli zemāk."
+
+#: src/goabackend/goakerberosprovider.c:1480
+msgid "Remember this password"
+msgstr "Atcerēties šo paroli"
+
+#: src/goabackend/goakerberosprovider.c:1490
+msgid "Operation was cancelled"
+msgstr "Darbība tika atcelta"
+
+#: src/goabackend/goakerberosprovider.c:1672
+#, c-format
 msgid "Identity service returned invalid key"
-msgstr "Identitātes serviss atgrieza nederīgu atslēgu"
+msgstr "Identitātes pakalpojums atgrieza nederīgu atslēgu"
 
-#: src/goabackend/goamailclient.c:851
+#: src/goabackend/goamailclient.c:853
 #, c-format
 msgid "Invalid email address “%s”"
-msgstr "Nederīga e-pasta adrese “%s”"
+msgstr "Nederīga e-pasta adrese „%s”"
 
-#: src/goabackend/goamsgraphprovider.c:64
+#: src/goabackend/goamsgraphprovider.c:65
 msgid "Microsoft 365"
 msgstr "Microsoft 365"
 
 #. provider name
-#: src/goabackend/goamsgraphprovider.c:476
-#| msgid ""
-#| "Connect to a Microsoft 365 provider to access calendars, contacts and "
-#| "files"
+#: src/goabackend/goamsgraphprovider.c:488
 msgid "Connect to Microsoft 365 to access email, calendars, contacts and files"
 msgstr ""
-"Savienoties ar Microsoft 365, lai piekļūtu kalendāriem, e-pastam,  kontaktiem"
-" un datnēm"
+"Savienoties ar Microsoft 365, lai piekļūtu kalendāriem, e-pastam, kontaktiem "
+"un datnēm"
 
-#: src/goabackend/goamsgraphprovider.c:480
+#: src/goabackend/goamsgraphprovider.c:492
 msgid "Use Organization Account"
 msgstr "Izmantot organizācijas kontu"
 
-#: src/goabackend/goamsgraphprovider.c:481
+#: src/goabackend/goamsgraphprovider.c:493
 msgid "Connect using details from an organization or developer account"
 msgstr ""
-"Savienoties izmantojot informāciju no organizācijas vai izstrādātāja konta"
+"Savienoties, izmantojot organizācijas vai izstrādātāja konta informāciju"
 
-#. Translators: See https://learn.microsoft.com/globalization/reference/microsoft-terminology
-#: src/goabackend/goamsgraphprovider.c:488
+#. Translators: See
+#. https://learn.microsoft.com/globalization/reference/microsoft-terminology
+#: src/goabackend/goamsgraphprovider.c:500
 msgid "Enter the details provided by your organization"
 msgstr "Ievadiet informāciju, ko sniedz jūsu organizācija"
 
-#: src/goabackend/goamsgraphprovider.c:490
-#| msgid "_Client ID"
+#: src/goabackend/goamsgraphprovider.c:502
 msgid "_Client ID (Optional)"
 msgstr "_Klienta ID (neobligāts)"
 
-#. Translators: See https://learn.microsoft.com/globalization/reference/microsoft-terminology
-#: src/goabackend/goamsgraphprovider.c:492
-#| msgid "_Client ID"
+#. Translators: See
+#. https://learn.microsoft.com/globalization/reference/microsoft-terminology
+#: src/goabackend/goamsgraphprovider.c:504
 msgid "_Tenant ID"
-msgstr "_Tenant ID"
+msgstr "_Nomnieka ID"
 
-#: src/goabackend/goamsgraphprovider.c:493
+#: src/goabackend/goamsgraphprovider.c:505
 msgid "Example ID: 00000000-0000-0000-0000-000000000000"
 msgstr "Piemēra ID: 00000000-0000-0000-0000-000000000000"
 
-#: src/goabackend/goamsgraphprovider.c:496
-#: src/goabackend/goaoauth2provider.c:943
-#: src/goabackend/goaproviderdialog.c:701
-msgid "_Sign In…"
-msgstr "Ierak_stīties…"
-
-#: src/goabackend/goaoauth2provider.c:653
+#: src/goabackend/goaoauth2provider.c:754
 #, c-format
 msgid ""
 "Expected status 200 when requesting access token, instead got status %d (%s)"
 msgstr ""
-"Kad pieprasīja piekļuves marķieri, tika gaidīts statuss 200, tā vietā saņēma "
-"statusu %d (%s)"
+"Pieprasot piekļuves marķieri, tika gaidīts statuss 200, bet saņemts statuss "
+"%d (%s)"
 
-#: src/goabackend/goaoauth2provider.c:797
+#: src/goabackend/goaoauth2provider.c:907
 msgid "Authorization response: "
-msgstr "Pilnvarošanas atbilde:"
+msgstr "Pilnvarošanas atbilde: "
 
-#: src/goabackend/goaoauth2provider.c:860
-#, c-format
-msgid "Authorization response: %s"
-msgstr "Pilnvarošanas atbilde: %s"
-
-#: src/goabackend/goaoauth2provider.c:868
-msgid "Failed to authenticate"
-msgstr "Neizdevās autentificēt"
-
-#: src/goabackend/goaoauth2provider.c:904
+#: src/goabackend/goaoauth2provider.c:1047
 msgid "Error getting an Access Token: "
-msgstr "Kļūda, saņemto pieejas marķieri: "
+msgstr "Kļūda, saņemot piekļuves marķieri: "
 
-#: src/goabackend/goaoauth2provider.c:920
+#: src/goabackend/goaoauth2provider.c:1063
 msgid "Error getting identity: "
 msgstr "Kļūda, saņemot identitāti: "
 
-#: src/goabackend/goaoauth2provider.c:941
+#: src/goabackend/goaoauth2provider.c:1101
 #, c-format
 msgid "Sign in to %s with your browser"
-msgstr "Ierakstieties %s ar savu pārlūku"
+msgstr "Pierakstieties pakalpojumā %s, izmantojot pārlūku"
 
-#: src/goabackend/goaoauth2provider.c:1530
+#: src/goabackend/goaoauth2provider.c:1614
+#: src/goabackend/goaoauth2provider.c:1786
+#: src/goabackend/goaowncloudprovider.c:824
+msgid "Copied to clipboard"
+msgstr "Nokopēts starpliktuvē"
+
+#: src/goabackend/goaoauth2provider.c:1737
+#: src/goabackend/goaowncloudprovider.c:1139
 #, c-format
 msgid "Was asked to log in as %s, but logged in as %s"
-msgstr "Tika prasīts, lai ierakstās kā %s, bet ierakstījās kā %s"
+msgstr "Tika prasīts pierakstīties kā %s, bet pierakstīšanās notika kā %s"
 
-#: src/goabackend/goaoauth2provider.c:1758
+#: src/goabackend/goaoauth2provider.c:1980
+#, c-format
 msgid "Credentials do not contain access_token"
 msgstr "Akreditācijas dati nesatur access_token"
 
-#: src/goabackend/goaoauth2provider.c:1802
+#: src/goabackend/goaoauth2provider.c:2024
 #, c-format
 msgid "Failed to refresh access token (%s, %d): "
 msgstr "Neizdevās atsvaidzināt piekļuves marķieri (%s, %d): "
 
-#: src/goabackend/goaowncloudprovider.c:55
+#: src/goabackend/goaowncloudprovider.c:65
+#: src/goabackend/goaowncloudprovider.c:849
 msgid "Nextcloud"
 msgstr "Nextcloud"
 
-#: src/goabackend/goaprovider.c:118
+#: src/goabackend/goaowncloudprovider.c:526 src/goabackend/goautils.c:796
+msgid "Not supported"
+msgstr "Nav atbalstīts"
+
+#: src/goabackend/goaowncloudprovider.c:850
+msgid "Add a Nextcloud account by providing your server address"
+msgstr "Pievienojiet Nextcloud kontu, norādot sava servera adresi"
+
+#: src/goabackend/goaowncloudprovider.c:853
+#: src/goabackend/goawebdavprovider.c:403
+msgid "_Server Address"
+msgstr "_Servera adrese"
+
+#: src/goabackend/goaowncloudprovider.c:854
+#: src/goabackend/goawebdavprovider.c:404
+msgid "Examples: example.com, 192.168.0.82"
+msgstr "Piemēri — example.com, 192.168.0.82"
+
+#: src/goabackend/goaprovider.c:117
 msgid "_Mail"
-msgstr "Pasta_m"
+msgstr "_Pasts"
 
-#: src/goabackend/goaprovider.c:123
+#: src/goabackend/goaprovider.c:122
 msgid "Cale_ndar"
-msgstr "Kale_ndāram"
+msgstr "Kale_ndārs"
 
-#: src/goabackend/goaprovider.c:128
+#: src/goabackend/goaprovider.c:127
 msgid "_Contacts"
-msgstr "_Kontaktiem"
+msgstr "_Kontakti"
 
-#: src/goabackend/goaprovider.c:133
+#: src/goabackend/goaprovider.c:132
 msgid "C_hat"
-msgstr "Tē_rzēšanai"
+msgstr "Tē_rzēšana"
 
-#: src/goabackend/goaprovider.c:138
+#: src/goabackend/goaprovider.c:137
 msgid "_Documents"
-msgstr "_Dokumentiem"
+msgstr "_Dokumenti"
 
-#: src/goabackend/goaprovider.c:143
+#: src/goabackend/goaprovider.c:142
 msgid "M_usic"
 msgstr "Mū_zika"
 
-#: src/goabackend/goaprovider.c:148
+#: src/goabackend/goaprovider.c:147
 msgid "_Photos"
-msgstr "_Fotogrāfijām"
+msgstr "_Fotogrāfijas"
 
-#: src/goabackend/goaprovider.c:153
+#: src/goabackend/goaprovider.c:152
 msgid "_Files"
-msgstr "_Datnēm"
+msgstr "_Datnes"
 
-#: src/goabackend/goaprovider.c:158
+#: src/goabackend/goaprovider.c:157
 msgid "Network _Resources"
 msgstr "Tīkla _resursi"
 
-#: src/goabackend/goaprovider.c:163
+#: src/goabackend/goaprovider.c:162
 msgid "_Read Later"
 msgstr "_Lasīt vēlāk"
 
-#: src/goabackend/goaprovider.c:168
+#: src/goabackend/goaprovider.c:167
 msgid "Prin_ters"
 msgstr "Prin_teri"
 
-#: src/goabackend/goaprovider.c:173
+#: src/goabackend/goaprovider.c:172
 msgid "_Maps"
 msgstr "_Kartes"
 
-#: src/goabackend/goaprovider.c:178
+#: src/goabackend/goaprovider.c:177
 msgid "T_o Do"
 msgstr "_Darāmie darbi"
 
-#: src/goabackend/goaprovider.c:1066
+#: src/goabackend/goaprovider.c:1065
 msgid "Account is disabled"
-msgstr "Konts ir izslēgts"
+msgstr "Konts ir atspējots"
 
-#: src/goabackend/goaprovider.c:1079
-msgid "Unknown error"
-msgstr "Nezināma kļūda"
-
-#: src/goabackend/goaprovider.c:1098
+#: src/goabackend/goaprovider.c:1097
 #, c-format
 msgid "ensure_credentials_sync is not implemented on type %s"
 msgstr "ensure_credentials_sync nav implementēta tipam %s"
@@ -559,118 +570,123 @@ msgstr "ensure_credentials_sync nav implementēta tipam %s"
 #. Translators: this is the title of the "Add Account" and "Refresh
 #. * Account" dialogs. The %s is the name of the provider. eg.,
 #. * 'Google'.
-#.
-#: src/goabackend/goaproviderdialog.c:174
+#: src/goabackend/goaproviderdialog.c:183
 #, c-format
 msgid "%s Account"
 msgstr "%s konts"
 
-#: src/goabackend/goaproviderdialog.c:618
+#: src/goabackend/goaproviderdialog.c:627
 msgid "Remove this Account?"
-msgstr "Izņemt šo kontu?"
+msgstr "Noņemt šo kontu?"
 
-#: src/goabackend/goaproviderdialog.c:619
+#: src/goabackend/goaproviderdialog.c:628
 msgid ""
 "If you remove this Online Account you will have to connect to it again to "
 "use it with apps and services."
 msgstr ""
-"Ja izņemsiet šo tiešsaistes kontu, jums būs ar to atkal jāsavienojas, lai to "
-"izmantotu ar lietotnēm uz pakalpojumiem."
+"Ja noņemsiet šo tiešsaistes kontu, jums būs ar to atkal jāsavienojas, lai to "
+"izmantotu ar lietotnēm un pakalpojumiem."
 
-#: src/goabackend/goaproviderdialog.c:621
+#: src/goabackend/goaproviderdialog.c:630
 msgid "_Cancel"
 msgstr "At_celt"
 
-#: src/goabackend/goaproviderdialog.c:622
+#: src/goabackend/goaproviderdialog.c:631
 msgid "_Remove"
-msgstr "_Izņemt"
+msgstr "_Noņemt"
 
-#: src/goabackend/goaproviderdialog.c:700
+#: src/goabackend/goaproviderdialog.c:767
+msgid "An account with that name already exists"
+msgstr "Konts ar šādu nosaukumu jau eksistē"
+
+#: src/goabackend/goaproviderdialog.c:839
 msgid "Sign in to reconnect to this account"
-msgstr "Ierakstieties, lai atkal savienotos ar šo kontu"
+msgstr "Pierakstieties, lai atkal savienotos ar šo kontu"
 
-#: src/goabackend/goaproviderdialog.c:754
+#: src/goabackend/goaproviderdialog.c:868
+msgid "_Account Description"
+msgstr "_Konta apraksts"
+
+#: src/goabackend/goaproviderdialog.c:940
 msgid "_Remove…"
-msgstr "_Izņemt…"
+msgstr "_Noņemt…"
 
-#: src/goabackend/goaproviderdialog.c:849
+#: src/goabackend/goaproviderdialog.c:1036
 msgid "_Sign In"
-msgstr "Ierak_stīties"
+msgstr "Pierakstīt_ies"
 
-#: src/goabackend/goaproviderdialog.c:911
+#: src/goabackend/goaproviderdialog.c:1098
 msgid "_Try Again"
 msgstr "Mēģinā_t vēlreiz"
 
-#: src/goabackend/goaproviderdialog.c:915
+#: src/goabackend/goaproviderdialog.c:1102
 msgid "_Ignore"
 msgstr "_Ignorēt"
 
-#: src/goabackend/goaproviderdialog.c:1187
+#: src/goabackend/goaproviderdialog.c:1374
 msgid "Dialog was dismissed"
 msgstr "Dialoglodziņš tika atmests"
 
 #. TODO: more specific
 #: src/goabackend/goasmtpauth.c:164
+#, c-format
 msgid "TLS not available"
 msgstr "TLS nav pieejams"
 
-#: src/goabackend/goasmtpauth.c:470
+#: src/goabackend/goasmtpauth.c:481
+#, c-format
 msgid "Unknown authentication mechanism"
 msgstr "Nezināms autentifikācijas mehānisms"
 
-#: src/goabackend/goautils.c:77
+#: src/goabackend/goautils.c:80
 #, c-format
 msgid "A %s account already exists for %s"
-msgstr "%s konts jau eksistē priekš %s"
+msgstr "%s konts lietotājam %s jau eksistē"
 
 #. TODO: more specific
-#: src/goabackend/goautils.c:190
+#: src/goabackend/goautils.c:193
 msgid "Failed to delete credentials from the keyring"
 msgstr "Neizdevās izdzēst akreditācijas datus no atslēgu saišķa"
 
 #. TODO: more specific
-#: src/goabackend/goautils.c:238
+#: src/goabackend/goautils.c:241
 msgid "Failed to retrieve credentials from the keyring"
 msgstr "Neizdevās saņemt akreditācijas datus no atslēgu saišķa"
 
 #. TODO: more specific
-#: src/goabackend/goautils.c:248
+#: src/goabackend/goautils.c:251
 msgid "No credentials found in the keyring"
 msgstr "Neizdevās atrast akreditācijas datus atslēgu saišķī"
 
-#: src/goabackend/goautils.c:261
+#: src/goabackend/goautils.c:264
 msgid "Error parsing result obtained from the keyring: "
-msgstr "Kļūda, pasējot rezultātu, kas iegūts no atslēgu saišķa: "
+msgstr "Kļūda, parsējot rezultātu, kas iegūts no atslēgu saišķa: "
 
 #. Translators: The %s is the type of the provider, e.g. 'google' or 'yahoo'
-#: src/goabackend/goautils.c:302
+#: src/goabackend/goautils.c:305
 #, c-format
 msgid "GOA %s credentials for identity %s"
 msgstr "GOA %s akreditācijas dati identitātei %s"
 
 #. TODO: more specific
-#: src/goabackend/goautils.c:319
+#: src/goabackend/goautils.c:322
 msgid "Failed to store credentials in the keyring"
 msgstr "Neizdevās noglabāt akreditācijas datus atslēgu saišķī"
 
-#: src/goabackend/goautils.c:787
-msgid "Not supported"
-msgstr "Nav atbalstīts"
-
-#: src/goabackend/goautils.c:791
+#: src/goabackend/goautils.c:800
 msgid "Not found"
 msgstr "Nav atrasts"
 
-#: src/goabackend/goautils.c:805
+#: src/goabackend/goautils.c:814
 #, c-format
 msgid "Code: %u — Unexpected response from server"
 msgstr "Kods: %u — negaidīta atbilde no servera"
 
-#: src/goabackend/goautils.c:830
+#: src/goabackend/goautils.c:839
 msgid "The signing certificate authority is not known."
 msgstr "Parakstošā sertifikātu institūcija nav zināma."
 
-#: src/goabackend/goautils.c:834
+#: src/goabackend/goautils.c:843
 msgid ""
 "The certificate does not match the expected identity of the site that it was "
 "retrieved from."
@@ -678,31 +694,31 @@ msgstr ""
 "Sertifikāts neatbilst gaidītajai vietnes identitātei, no kuras tas tika "
 "saņemts."
 
-#: src/goabackend/goautils.c:839
+#: src/goabackend/goautils.c:848
 msgid "The certificate’s activation time is still in the future."
 msgstr "Sertifikāta aktivizēšanas laiks vēl aizvien ir nākotnē."
 
-#: src/goabackend/goautils.c:843
+#: src/goabackend/goautils.c:852
 msgid "The certificate has expired."
 msgstr "Sertifikāta derīgums ir beidzies."
 
-#: src/goabackend/goautils.c:847
+#: src/goabackend/goautils.c:856
 msgid "The certificate has been revoked."
 msgstr "Sertifikāts tika atsaukts."
 
-#: src/goabackend/goautils.c:851
+#: src/goabackend/goautils.c:860
 msgid "The certificate’s algorithm is considered insecure."
 msgstr "Sertifikāta algoritms tiek uzskatīts par nedrošu."
 
-#: src/goabackend/goautils.c:857
+#: src/goabackend/goautils.c:866
 msgid "Invalid certificate."
 msgstr "Nederīgs sertifikāts."
 
 #. TODO: more specific
-#: src/goabackend/goautils.c:892
+#: src/goabackend/goautils.c:901
 #, c-format
 msgid "Did not find %s with identity “%s” in credentials"
-msgstr "Akreditācijas datos neizdevās atrast %s ar identitāti “%s”"
+msgstr "Akreditācijas datos neizdevās atrast %s ar identitāti „%s”"
 
 #: src/goabackend/goawebdavprovider.c:399
 msgid "Calendar, Contacts and Files"
@@ -713,20 +729,12 @@ msgid ""
 "Add a calendar, contacts and files account by entering your WebDAV server "
 "and account details"
 msgstr ""
-"Pievienojiet kalendāra, kontaktu, un datņu kontu, ievadot sava WebDAV "
-"servera un konta informāciju"
-
-#: src/goabackend/goawebdavprovider.c:403
-msgid "_Server Address"
-msgstr "_Servera adrese"
-
-#: src/goabackend/goawebdavprovider.c:404
-msgid "Examples: example.com, 192.168.0.82"
-msgstr "Piemēri — example.com, 192.168.0.82"
+"Pievienojiet kalendāra, kontaktu un datņu kontu, ievadot sava WebDAV servera "
+"un konta informāciju"
 
 #: src/goabackend/goawebdavprovider.c:414
 msgid "Server Addresses (Optional)"
-msgstr "Servera adrese (neobligāti)"
+msgstr "Serveru adreses (neobligāti)"
 
 #: src/goabackend/goawebdavprovider.c:415
 msgid "Files"
@@ -740,75 +748,72 @@ msgstr "Kalendārs (CalDAV)"
 msgid "Contacts (CardDAV)"
 msgstr "Kontakti (CardDAV)"
 
-#: src/goabackend/goawindowsliveprovider.c:56
-#| msgid "Microsoft 365"
-msgid "Microsoft"
-msgstr "Microsoft"
-
-#: src/goaidentity/goaidentityservice.c:564
+#: src/goaidentity/goaidentityservice.c:565
 msgid "Initial secret key is invalid"
 msgstr "Sākotnējā slepenā atslēga nav derīga"
 
 #. TODO: more specific
-#: src/goaidentity/goaidentityservice.c:786
+#: src/goaidentity/goaidentityservice.c:787
 #, c-format
 msgid "Couldn't get GoaObject for object path %s"
 msgstr "Nevarēja saņemt GoaObject objekta ceļam %s"
 
-#: src/goaidentity/goaidentityservice.c:1119
+#: src/goaidentity/goaidentityservice.c:1120
 #, c-format
 msgid "The network realm %s needs some information to sign you in."
 msgstr ""
-"Lai jūs varētu ierakstīties, tīkla nogabalam %s vajag papildu informāciju"
+"Lai jūs varētu pierakstīties, tīkla sfērai %s vajag papildu informāciju."
 
-#: src/goaidentity/goakerberosidentity.c:293
-#: src/goaidentity/goakerberosidentity.c:301
-#: src/goaidentity/goakerberosidentity.c:695
+#: src/goaidentity/goakerberosidentity.c:294
+#: src/goaidentity/goakerberosidentity.c:302
+#: src/goaidentity/goakerberosidentity.c:696
 msgid "Could not find identity in credential cache: "
 msgstr "Nevarēja atrast identitāti akreditācijas datu kešā: "
 
-#: src/goaidentity/goakerberosidentity.c:707
+#: src/goaidentity/goakerberosidentity.c:708
 msgid "Could not find identity credentials in cache: "
 msgstr "Nevarēja atrast identitātes akreditācijas datus kešā: "
 
-#: src/goaidentity/goakerberosidentity.c:751
+#: src/goaidentity/goakerberosidentity.c:752
 msgid "Could not sift through identity credentials in cache: "
-msgstr "Nevarēja iziet cauri identitātes akreditācijas datiem kešā: "
+msgstr "Nevarēja izskatīt identitātes akreditācijas datus kešā: "
 
-#: src/goaidentity/goakerberosidentity.c:763
+#: src/goaidentity/goakerberosidentity.c:764
 msgid "Could not finish up sifting through identity credentials in cache: "
-msgstr "Nevarēja pabeigt iziet cauri identitātes akreditācijas datiem kešā: "
+msgstr "Nevarēja pabeigt identitātes akreditācijas datu izskatīšanu kešā: "
 
-#: src/goaidentity/goakerberosidentity.c:1406
+#: src/goaidentity/goakerberosidentity.c:1407
+#, c-format
 msgid "No associated identification found"
 msgstr "Nav atrasta saistīta identitāte"
 
-#: src/goaidentity/goakerberosidentity.c:1535
+#: src/goaidentity/goakerberosidentity.c:1536
 msgid "Could not create credential cache: "
 msgstr "Neizdevās izveidot akreditācijas datu kešu: "
 
-#: src/goaidentity/goakerberosidentity.c:1575
+#: src/goaidentity/goakerberosidentity.c:1576
 msgid "Could not initialize credentials cache: "
 msgstr "Nevarēja inicializēt akreditācijas datu kešu: "
 
-#: src/goaidentity/goakerberosidentity.c:1588
+#: src/goaidentity/goakerberosidentity.c:1589
 msgid "Could not store new credentials in credentials cache: "
 msgstr "Neizdevās noglabāt jaunus akreditācijas datus kešā: "
 
-#: src/goaidentity/goakerberosidentity.c:1824
+#: src/goaidentity/goakerberosidentity.c:1825
+#, c-format
 msgid "Not signed in"
-msgstr "Nav ierakstījies"
+msgstr "Pierakstīšanās nav veikta"
 
-#: src/goaidentity/goakerberosidentity.c:1837
+#: src/goaidentity/goakerberosidentity.c:1838
 msgid "Could not get the default principal: "
 msgstr "Neizdevās saņemt noklusējuma identitāti: "
 
-#: src/goaidentity/goakerberosidentity.c:1850
+#: src/goaidentity/goakerberosidentity.c:1851
 #, c-format
 msgid "Could not get renewed credentials from the KDC for identity %s: "
-msgstr "Nevarēja atjaunot akreditācijas datus no KDC identitātei %s: "
+msgstr "Nevarēja saņemt atjaunotus akreditācijas datus no KDC identitātei %s: "
 
-#: src/goaidentity/goakerberosidentity.c:1898
+#: src/goaidentity/goakerberosidentity.c:1899
 msgid "Could not erase identity: "
 msgstr "Nevarēja izdzēst identitāti: "
 
@@ -824,179 +829,3 @@ msgstr "Neizdevās izveidot akreditācijas datu kešu identitātei"
 #, c-format
 msgid "Error closing file descriptor: %s"
 msgstr "Kļūda, aizverot datnes deskriptoru — %s"
-
-#~ msgid "_Sign in…"
-#~ msgstr "Ierak_stīties…"
-
-#~ msgid "Common"
-#~ msgstr "Kopējs"
-
-#~ msgid "Custom"
-#~ msgstr "Pielāgots"
-
-#~ msgid "Advanced"
-#~ msgstr "Paplašināti"
-
-#~ msgid "_Issuer"
-#~ msgstr "_Izdevējs"
-
-#~ msgid "C_ustom Issuer"
-#~ msgstr "_Pielāgots izdevējs"
-
-#~ msgid "Example provider: example.com"
-#~ msgstr "Pakalpojuma sniedzēja piemērs — example.com"
-
-#~ msgid "Microsoft Personal"
-#~ msgstr "Microsoft Personal"
-
-#~ msgid "C_onnect"
-#~ msgstr "Savien_oties"
-
-#~ msgid "Connecting…"
-#~ msgstr "Savienojas…"
-
-#, c-format
-#~ msgid "Dialog was dismissed (%s, %d): "
-#~ msgstr "Dialoglodziņš tika atmests (%s, %d): "
-
-#~ msgid "Error connecting to Microsoft Exchange server"
-#~ msgstr "Kļūda savienojoties ar Microsoft Exchange serveri"
-
-#~ msgid "Facebook"
-#~ msgstr "Facebook"
-
-#~| msgid "Error connecting to Last.fm"
-#~ msgid "Error connecting to Fedora"
-#~ msgstr "Kļūda savienojoties ar Fedora"
-
-#~ msgid "Flickr"
-#~ msgstr "Flickr"
-
-#~ msgid "Your system time is invalid. Check your date and time settings."
-#~ msgstr "Sistēmas laiks nav derīgs. Pārbaudiet datuma un laika iestatījumus."
-
-#~ msgid "Foursquare"
-#~ msgstr "Foursquare"
-
-#~ msgid "Server does not support PLAIN"
-#~ msgstr "Serveris neatbalsta PLAIN"
-
-#~ msgid "_Forward"
-#~ msgstr "Uz _priekšu"
-
-#~ msgid "Error connecting to IMAP server"
-#~ msgstr "Kļūda savienojoties ar IMAP serveri"
-
-#~ msgid "Error connecting to SMTP server"
-#~ msgstr "Kļūda savienojoties ar SMTP serveri"
-
-#~ msgid "Enterprise Login (Kerberos)"
-#~ msgstr "Uzņēmuma lietotājvārds (Kerberos)"
-
-#~ msgid "Error connecting to enterprise identity server"
-#~ msgstr "Kļūda savienojoties ar uzņēmuma identitātes serveri"
-
-#~ msgid "Last.fm"
-#~ msgstr "Last.fm"
-
-#~ msgid "Error connecting to Last.fm"
-#~ msgstr "Kļūda savienojoties ar Last.fm"
-
-#~ msgid "Media Server"
-#~ msgstr "Mediju serveris"
-
-#~ msgid ""
-#~ "Personal content can be added to your applications through a media server "
-#~ "account."
-#~ msgstr ""
-#~ "Personālo saturu var pievienot pie savas lietotnes caur mediju servera "
-#~ "kontu."
-
-#~ msgid "Available Media Servers"
-#~ msgstr "Pieejamie mediju serveri"
-
-#~ msgid "No media servers found"
-#~ msgstr "Nav atrastu mediju serveru"
-
-#~ msgid "Missing access_token or access_token_secret headers in response"
-#~ msgstr "Atbildē trūkts access_token vai access_token_secret galveņu"
-
-#~ msgid "Error getting a Request Token: "
-#~ msgstr "Kļūda, saņemot pieprasījuma marķieri: "
-
-#, c-format
-#~ msgid ""
-#~ "Expected status 200 for getting a Request Token, instead got status %d "
-#~ "(%s)"
-#~ msgstr ""
-#~ "Saņemot pieprasījuma marķieri, gaidīja rezultātu 200, tā vietā saņēma "
-#~ "statusu %d (%s)"
-
-#~ msgid "Missing request_token or request_token_secret headers in response"
-#~ msgstr "Atbildē trūkts request_token vai request_token_secret galveņu"
-
-#~ msgid "Credentials do not contain access_token or access_token_secret"
-#~ msgstr "Akreditācijas dati nesatur access_token vai access_token_secret"
-
-#~| msgid "Error connecting to ownCloud server"
-#~ msgid "Error connecting to Nextcloud server"
-#~ msgstr "Kļūda savienojoties ar Nextcloud serveri"
-
-#~ msgid "Pocket"
-#~ msgstr "Pocket"
-
-#~ msgid "No username or access_token"
-#~ msgstr "Nav lietotājvārda vai piekļuves marķiera"
-
-#~ msgid "Use for"
-#~ msgstr "Izmantot"
-
-#~ msgid "Error logging into the account"
-#~ msgstr "Kļūda, ierakstoties kontā"
-
-#~ msgid "Credentials have expired"
-#~ msgstr "Pilnvaras termiņš ir beidzies"
-
-#~ msgid "Cannot resolve hostname"
-#~ msgstr "Nevar atšķetināt resursdatora nosaukumu"
-
-#~ msgid "Cannot resolve proxy hostname"
-#~ msgstr "Nevar atšķetināt starpnieka servera nosaukumu"
-
-#, c-format
-#~ msgid "Loading “%s”…"
-#~ msgstr "Ielādē “%s”…"
-
-#~ msgid "Could not renew identity: Not signed in"
-#~ msgstr "Nevarēja atjaunot identitāti — nav ierakstījies"
-
-#~ msgid "Could not renew identity: "
-#~ msgstr "Nevarēja atjaunot identitāti: "
-
-#~ msgid "Telepathy chat account not found"
-#~ msgstr "Nav atrasts Telepathy tērzēšanas konts"
-
-#~ msgid "Failed to create a user interface for %s"
-#~ msgstr "Neizdevās izveidot %s lietotāja saskarni"
-
-#~ msgid "Connection Settings"
-#~ msgstr "Savienojuma iestatījumi"
-
-#~ msgid "_OK"
-#~ msgstr "_Labi"
-
-#~ msgid "Cannot save the connection parameters"
-#~ msgstr "Nevar saglabāt savienojuma parametrus"
-
-#~ msgid "Cannot save your personal information on the server"
-#~ msgstr "Uz servera nevar saglabāt jūsu personīgo informāciju"
-
-#~ msgid "_Connection Settings"
-#~ msgstr "_Savienojuma iestatījumi"
-
-#~ msgid "_Personal Details"
-#~ msgstr "_Personīgā informācija"
-
-#~ msgid "Todoist"
-#~ msgstr "Todoist"
-
